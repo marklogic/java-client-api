@@ -39,18 +39,26 @@ public class LockForUpdateTest extends AbstractOpticUpdateTest {
 			.lockForUpdate()
 			.write(op.docCols(null, op.xs.stringSeq("uri", "collections")));
 
-		// Run an eval that locks the URI and sleeps for 2 seconds, which will block the plan run below
+		// Run an eval that locks the URI and sleeps for 3 seconds, which will block the plan run below
 		new Thread(() -> {
 			Common.newServerAdminClient().newServerEval()
 				.javascript(String.format("declareUpdate(); " +
 					"xdmp.lockForUpdate('%s'); " +
-					"xdmp.sleep(2000); " +
+					"xdmp.sleep(3000); " +
 					"xdmp.documentSetCollections('%s', ['eval1']);", uri, uri))
 				.evalAs(String.class);
 		}).start();
 
-		// Immediately run a plan that updates the collections as well; this should be blocked while the eval thread
-		// above completes
+		// The eval runs on a new client and thread, so it needs a moment to connect and take the lock. Without a wait,
+		// the plan can win that race and run without being blocked.
+		try {
+			Thread.sleep(500);
+		} catch (InterruptedException e) {
+			Thread.currentThread().interrupt();
+			throw new RuntimeException(e);
+		}
+
+		// Run a plan that updates the collections as well; this should be blocked while the eval thread above completes
 		long start = System.currentTimeMillis();
 		rowManager.execute(plan);
 		long duration = System.currentTimeMillis() - start;
