@@ -67,7 +67,7 @@ def runTests(String image) {
 		export GRADLE_USER_HOME=$WORKSPACE/$GRADLE_DIR
 		export PATH=$GRADLE_USER_HOME:$JAVA_HOME/bin:$PATH
 		cd java-client-api
-		./gradlew mlDeploy -PmlForestDataDirectory=/space
+		./gradlew mlDeploy || exit $?
 		./gradlew marklogic-client-api-functionaltests:runFragileTests || true
 	'''
 
