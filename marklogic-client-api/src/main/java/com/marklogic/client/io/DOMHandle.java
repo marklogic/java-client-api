@@ -349,6 +349,11 @@ public class DOMHandle
       throw new MarkLogicIOException(e);
     }
   }
+  /**
+   * Parses the stream as XML, rejecting DOCTYPE declarations even when a resource resolver is set.
+   * @param serialization the input stream, which is closed after parsing
+   * @return the parsed document, or null if the stream is null
+   */
   @Override
   public Document toContent(InputStream serialization) {
     if (serialization == null) return null;
@@ -365,6 +370,7 @@ public class DOMHandle
       DOMImplementationLS domImpl = (DOMImplementationLS) factory.newDocumentBuilder().getDOMImplementation();
 
       LSParser parser = domImpl.createLSParser(DOMImplementationLS.MODE_SYNCHRONOUS, null);
+      parser.getDomConfig().setParameter("disallow-doctype", Boolean.TRUE);
       if (resolver != null) {
         parser.getDomConfig().setParameter("resource-resolver", resolver);
       }

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2010-2025 Progress Software Corporation and/or its subsidiaries or affiliates. All Rights Reserved.
+ * Copyright (c) 2010-2026 Progress Software Corporation and/or its subsidiaries or affiliates. All Rights Reserved.
  */
 package com.marklogic.client.test;
 
@@ -10,12 +10,21 @@ import com.marklogic.client.impl.HandleAccessor;
 import com.marklogic.client.io.*;
 import com.marklogic.client.io.marker.AbstractReadHandle;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.io.TempDir;
+import org.w3c.dom.ls.LSException;
 
 import jakarta.xml.bind.JAXBContext;
+import javax.xml.parsers.DocumentBuilderFactory;
 import java.io.ByteArrayInputStream;
 import java.io.Closeable;
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class ClosingHandlesTest {
@@ -34,6 +43,40 @@ public class ClosingHandlesTest {
     public boolean isClosed() {
       return isClosed;
     }
+  }
+
+  @Test
+  public void domHandleRejectsDoctypeInBuffer() {
+    DOMHandle handle = new DOMHandle();
+    byte[] xml = "<!DOCTYPE root><root/>".getBytes(StandardCharsets.UTF_8);
+    LSException error = assertThrows(LSException.class, () -> handle.fromBuffer(xml));
+    assertEquals(LSException.PARSE_ERR, error.code);
+  }
+
+  @Test
+  public void domHandleClosesStreamWhenRejectingDoctypeWithResolver() {
+    DOMHandle handle = new DOMHandle();
+    handle.setResolver((type, namespace, publicId, systemId, baseUri) -> {
+      throw new AssertionError("The resolver must not be consulted for a rejected DOCTYPE; systemId: " + systemId);
+    });
+    MockInputStream stream = new MockInputStream(
+      "<!DOCTYPE root SYSTEM \"http://localhost/x.dtd\"><root/>".getBytes(StandardCharsets.UTF_8));
+    LSException error = assertThrows(LSException.class, () -> HandleAccessor.receiveContent(handle, stream));
+    assertEquals(LSException.PARSE_ERR, error.code);
+    assertTrue(stream.isClosed());
+  }
+
+  @Test
+  public void domHandleRejectsXxeWithJdkParser(@TempDir Path dir) throws Exception {
+    Path secret = Files.writeString(dir.resolve("secret.txt"), "TOP-SECRET");
+    byte[] xml = ("<?xml version=\"1.0\"?><!DOCTYPE r [<!ENTITY x SYSTEM \"" + secret.toUri() + "\">]><r>&x;</r>")
+      .getBytes(StandardCharsets.UTF_8);
+    DOMHandle handle = new DOMHandle();
+    // The test classpath includes Apache Xerces; use the JDK's built-in parser, which applications get by default.
+    handle.setFactory(DocumentBuilderFactory.newDefaultInstance());
+    LSException error = assertThrows(LSException.class, () -> handle.fromBuffer(xml));
+    assertEquals(LSException.PARSE_ERR, error.code);
+    assertNull(handle.get());
   }
 
   @Test
