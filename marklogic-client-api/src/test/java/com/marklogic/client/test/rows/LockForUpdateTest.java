@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2010-2025 Progress Software Corporation and/or its subsidiaries or affiliates. All Rights Reserved.
+ * Copyright (c) 2010-2026 Progress Software Corporation and/or its subsidiaries or affiliates. All Rights Reserved.
  */
 package com.marklogic.client.test.rows;
 
@@ -65,9 +65,8 @@ public class LockForUpdateTest extends AbstractOpticUpdateTest {
 		System.out.println("DUR: " + duration);
 
 		assertTrue(duration > 1500,
-			"Because the eval call slept for 2 seconds, the duration of the plan execution should be at least " +
-				"1500ms, which is much longer than normal; it may not be at least 2 seconds due to the small delay in " +
-				"the Java layer of executing the plan; duration: " + duration);
+			"Because the eval call sleeps for 3 seconds and the plan starts about 500ms after it, the duration of the " +
+				"plan execution should be at least 1500ms, which is much longer than normal; duration: " + duration);
 
 		// Verify that the collections were set based on the plan, which should have run second
 		verifyMetadata(uri, metadata -> {

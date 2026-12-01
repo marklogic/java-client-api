@@ -24,6 +24,7 @@ import java.io.IOException;
 import java.io.StringReader;
 import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;
+import java.util.concurrent.atomic.AtomicInteger;
 import java.util.function.Function;
 import java.util.stream.Stream;
 
@@ -154,7 +155,15 @@ class StreamingPartRequestTest {
 
 	@Test
 	void streamingRequestIsNotSentWhenPingsFindServerUnavailable() {
-		useDigestClient();
+		// The limits are read when a client is created; the defaults would have this test wait for 2 minutes
+		System.setProperty(RESTServices.MAX_DELAY_PROP, "1");
+		System.setProperty(RESTServices.MIN_RETRY_PROP, "2");
+		try {
+			useDigestClient();
+		} finally {
+			System.clearProperty(RESTServices.MAX_DELAY_PROP);
+			System.clearProperty(RESTServices.MIN_RETRY_PROP);
+		}
 		serve(request -> {
 			if (request.getHeaders().get("Authorization") == null) {
 				return digestChallenge();
@@ -162,10 +171,37 @@ class StreamingPartRequestTest {
 			return new MockResponse.Builder().code("HEAD".equals(request.getMethod()) ? 503 : 200).build();
 		});
 
-		assertThrows(FailedRetryException.class, this::callWithStreamingPart);
+		long start = System.currentTimeMillis();
+		FailedRetryException ex = assertThrows(FailedRetryException.class, this::callWithStreamingPart);
+		long duration = System.currentTimeMillis() - start;
 
 		assertEquals(0, requests.stream().filter(r -> "POST".equals(r.getMethod())).count(),
 			"Content that can only be sent once must not be sent while the server is unavailable");
+		assertTrue(duration >= 1000, "The pings should be retried for the configured period of 1 second; " +
+			"duration: " + duration + "; message: " + ex.getMessage());
+		long pings = requests.stream()
+			.filter(r -> "HEAD".equals(r.getMethod()) && r.getHeaders().get("Authorization") != null).count();
+		assertTrue(pings >= 3, "The first ping should be followed by at least the configured 2 retries; pings: " + pings);
+	}
+
+	@Test
+	void streamingRequestIsSentOnceServerBecomesAvailable() {
+		useDigestClient();
+		AtomicInteger unavailablePings = new AtomicInteger(3);
+		serve(request -> {
+			if (request.getHeaders().get("Authorization") == null) {
+				return digestChallenge();
+			}
+			boolean unavailable = "HEAD".equals(request.getMethod()) && unavailablePings.getAndDecrement() > 0;
+			return new MockResponse.Builder().code(unavailable ? 503 : 200).build();
+		});
+
+		callWithStreamingPart();
+
+		List<String> methods = requests.stream()
+			.filter(r -> r.getHeaders().get("Authorization") != null).map(RecordedRequest::getMethod).toList();
+		assertEquals(List.of("HEAD", "HEAD", "HEAD", "HEAD", "POST"), methods,
+			"The ping should be retried until the server is available, and the body then sent once");
 	}
 
 	private void useDigestClient() {

@@ -305,14 +305,17 @@ public class OkHttpServices implements RESTServices {
 	/**
 	 * With digest authentication, the first request on a thread (or the first after a retry) is answered with a 401
 	 * challenge. OkHttp cannot send a one-shot body (e.g. a Reader) again to answer that challenge, so a body-less
-	 * ping takes the challenge first. If the server is unavailable, this waits and pings again. If it stays
-	 * unavailable, this fails without sending the body, so that content that can only be sent once is not consumed.
+	 * ping takes the challenge first. If the server is unavailable, this waits and pings again, within the same limits
+	 * as any other request that is retried: at least {@code minRetryAttempts} retries, and until
+	 * {@code maxDelayForRetries} has elapsed. If the server stays unavailable, this fails without sending the body, so
+	 * that content that can only be sent once is not consumed.
 	 */
 	private void pingServerBeforeOneShotRequest() {
-		final int maxPingRetries = 10;
-		int pingDelay = pingServer(baseUri, "ping", 0);
+		final long startTime = System.currentTimeMillis();
 		int pingRetries = 0;
-		while (pingDelay > 0 && pingRetries < maxPingRetries && !Thread.currentThread().isInterrupted()) {
+		int pingDelay = pingServer(baseUri, "ping", pingRetries);
+		while (pingDelay > 0 &&
+			(pingRetries < minRetryAttempts || (System.currentTimeMillis() - startTime) < maxDelayForRetries)) {
 			try {
 				Thread.sleep(pingDelay);
 			} catch (InterruptedException e) {
@@ -320,11 +323,13 @@ public class OkHttpServices implements RESTServices {
 				throw new MarkLogicIOException("Interrupted while waiting to ping server before sending a one-shot request", e);
 			}
 			pingRetries++;
-			pingDelay = pingServer(baseUri, "ping", 0);
+			pingDelay = pingServer(baseUri, "ping", pingRetries);
 		}
 		if (pingDelay > 0) {
 			throw new FailedRetryException(
-				"Service unavailable after " + pingRetries + " ping retries; did not send the request, as its content can only be sent once");
+				"Service unavailable and maximum retry period elapsed: " +
+					((System.currentTimeMillis() - startTime) / 1000) + " seconds after " + pingRetries +
+					" ping retries; did not send the request, as its content can only be sent once");
 		}
 	}
 
