@@ -5,11 +5,13 @@ package com.marklogic.client.impl;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.xml.sax.SAXException;
 
 import javax.xml.XMLConstants;
 import javax.xml.parsers.DocumentBuilder;
 import javax.xml.parsers.DocumentBuilderFactory;
 import javax.xml.parsers.ParserConfigurationException;
+import javax.xml.parsers.SAXParserFactory;
 import javax.xml.stream.FactoryConfigurationError;
 import javax.xml.stream.XMLInputFactory;
 import javax.xml.stream.XMLOutputFactory;
@@ -63,6 +65,30 @@ public final class XmlFactories {
 		factory.setProperty(XMLInputFactory.IS_SUPPORTING_EXTERNAL_ENTITIES, Boolean.FALSE);
 		factory.setProperty(XMLInputFactory.SUPPORT_DTD, false);
 		return factory;
+	}
+
+	/**
+	 * Creates a namespace-aware SAX factory configured with secure defaults.
+	 * @return a new SAX parser factory
+	 */
+	public static SAXParserFactory makeNewSAXParserFactory() {
+		SAXParserFactory factory = SAXParserFactory.newInstance();
+		factory.setNamespaceAware(true);
+		factory.setXIncludeAware(false);
+		setSaxFeature(factory, XMLConstants.FEATURE_SECURE_PROCESSING, true);
+		setSaxFeature(factory, "http://apache.org/xml/features/disallow-doctype-decl", true);
+		setSaxFeature(factory, "http://xml.org/sax/features/external-general-entities", false);
+		setSaxFeature(factory, "http://xml.org/sax/features/external-parameter-entities", false);
+		setSaxFeature(factory, "http://apache.org/xml/features/nonvalidating/load-external-dtd", false);
+		return factory;
+	}
+
+	private static void setSaxFeature(SAXParserFactory factory, String feature, boolean value) {
+		try {
+			factory.setFeature(feature, value);
+		} catch (ParserConfigurationException | SAXException e) {
+			logger.warn("Unable to set {} on SAXParserFactory; cause: {}", feature, e.getMessage());
+		}
 	}
 
 	public static TransformerFactory makeNewTransformerFactory() {

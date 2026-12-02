@@ -11,6 +11,7 @@ import com.marklogic.client.impl.XmlFactories;
 import com.marklogic.client.io.Format;
 import com.marklogic.client.io.StringHandle;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.io.TempDir;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -19,8 +20,11 @@ import javax.xml.stream.XMLOutputFactory;
 import javax.xml.stream.XMLStreamException;
 import javax.xml.stream.XMLStreamWriter;
 import java.io.ByteArrayInputStream;
+import java.io.IOException;
 import java.io.StringWriter;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -137,5 +141,33 @@ public class FailedRequestTest {
     } finally {
       sharedFactory.setNamespaceAware(namespaceAware);
     }
+  }
+
+  @Test
+  public void testErrorResponseDoesNotExpandDoctypeEntities() {
+    String xml = "<!DOCTYPE error [<!ENTITY x 'EXPANDED'>]>" +
+      "<error xmlns=\"http://marklogic.com/xdmp/error\"><message>&x;</message></error>";
+
+    FailedRequest failure = FailedRequest.getFailedRequest(400, "application/xml",
+      new ByteArrayInputStream(xml.getBytes(StandardCharsets.UTF_8)));
+
+    assertEquals(400, failure.getStatusCode());
+    assertNotNull(failure.getMessage());
+    assertFalse(failure.getMessage().contains("EXPANDED"));
+  }
+
+  @Test
+  public void testErrorResponseDoesNotExpandExternalEntities(@TempDir Path directory) throws IOException {
+    Path secret = directory.resolve("entity.txt");
+    Files.writeString(secret, "EXTERNAL_ENTITY_CONTENT", StandardCharsets.UTF_8);
+    String xml = "<!DOCTYPE error [<!ENTITY x SYSTEM \"" + secret.toUri() + "\">]>" +
+      "<error xmlns=\"http://marklogic.com/xdmp/error\"><message>&x;</message></error>";
+
+    FailedRequest failure = FailedRequest.getFailedRequest(400, "application/xml",
+      new ByteArrayInputStream(xml.getBytes(StandardCharsets.UTF_8)));
+
+    assertEquals(400, failure.getStatusCode());
+    assertNotNull(failure.getMessage());
+    assertFalse(failure.getMessage().contains("EXTERNAL_ENTITY_CONTENT"));
   }
 }
