@@ -1,11 +1,10 @@
 /*
- * Copyright (c) 2010-2025 Progress Software Corporation and/or its subsidiaries or affiliates. All Rights Reserved.
+ * Copyright (c) 2010-2026 Progress Software Corporation and/or its subsidiaries or affiliates. All Rights Reserved.
  */
 package com.marklogic.client.io;
 
 import java.io.InputStream;
 import java.io.InputStreamReader;
-import java.io.UnsupportedEncodingException;
 import java.nio.charset.StandardCharsets;
 import java.util.HashMap;
 
@@ -13,12 +12,18 @@ import jakarta.xml.bind.JAXBContext;
 import jakarta.xml.bind.JAXBException;
 import jakarta.xml.bind.Marshaller;
 import jakarta.xml.bind.Unmarshaller;
+import javax.xml.parsers.ParserConfigurationException;
+import javax.xml.transform.sax.SAXSource;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.xml.sax.InputSource;
+import org.xml.sax.SAXException;
+import org.xml.sax.XMLReader;
 
 import com.marklogic.client.MarkLogicBindingException;
 import com.marklogic.client.MarkLogicIOException;
+import com.marklogic.client.impl.XmlFactories;
 import com.marklogic.client.io.marker.OperationNotSupported;
 import com.marklogic.client.io.marker.QueryOptionsListReadHandle;
 import com.marklogic.client.query.QueryOptionsListBuilder;
@@ -89,9 +94,12 @@ public class QueryOptionsListHandle
   @Override
   protected void receiveContent(InputStream content) {
     try {
+      XMLReader reader = XmlFactories.makeNewSAXParserFactory().newSAXParser().getXMLReader();
       optionsHolder = (QueryOptionsListBuilder.OptionsList) unmarshaller.unmarshal(
-        new InputStreamReader(content, StandardCharsets.UTF_8)
-      );
+        new SAXSource(reader, new InputSource(new InputStreamReader(content, StandardCharsets.UTF_8))));
+    } catch (ParserConfigurationException | SAXException e) {
+      logger.error("Failed to create XML parser for query options list", e);
+      throw new MarkLogicIOException(e);
     } catch (JAXBException e) {
       logger.error("Failed to unmarshall query options list",e);
       throw new MarkLogicIOException(e);
