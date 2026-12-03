@@ -559,6 +559,21 @@ public class OkHttpServices implements RESTServices {
 		return sendRequestWithRetry(requestBldr, true, doFunction, resendableConsumer);
 	}
 
+	/**
+	 * A request is sent again after a 502, 503 or 504. Content that can only be read once (e.g. an InputStream) was
+	 * consumed by the attempt that failed, so the request would be sent again without that content. This applies to
+	 * every request body, as each reports via {@code isOneShot()} whether its content can be sent again.
+	 *
+	 * @param response the response with a retryable status, which the caller has already closed
+	 */
+	private void throwIfRequestCannotBeSentAgain(Response response) {
+		RequestBody sentBody = response.request().body();
+		if (sentBody != null && sentBody.isOneShot()) {
+			resetFirstRequestFlag();
+			throw new ResourceNotResendableException("Cannot retry request for " + response.request().url().encodedPath());
+		}
+	}
+
 	private Response sendRequestWithRetry(
 		Request.Builder requestBldr, boolean isRetryable, Function<Request.Builder, Response> doFunction, Consumer<Boolean> resendableConsumer
 	) {
@@ -610,6 +625,7 @@ public class OkHttpServices implements RESTServices {
 			 * scenarios, we pass it as null and it is just a no-operation.
 			 */
 			if (resendableConsumer != null) resendableConsumer.accept(null);
+			throwIfRequestCannotBeSentAgain(response);
 			/*
 			 * Calculate the delay before which we shouldn't retry
 			 */
@@ -1958,6 +1974,7 @@ public class OkHttpServices implements RESTServices {
 				int retryAfter = Utilities.parseInt(retryAfterRaw);
 
 				closeResponse(response);
+				throwIfRequestCannotBeSentAgain(response);
 
 				retryContext.calculateNextDelay(retryAfter, calculateDelay(retryContext.getRetry()));
 			}
@@ -4691,6 +4708,7 @@ public class OkHttpServices implements RESTServices {
 			int retryAfter = Utilities.parseInt(retryAfterRaw);
 
 			closeResponse(response);
+			throwIfRequestCannotBeSentAgain(response);
 
 			retryContext.calculateNextDelay(retryAfter, calculateDelay(retryContext.getRetry()));
 		}
