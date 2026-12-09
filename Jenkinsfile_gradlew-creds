@@ -5,46 +5,60 @@ pipeline {
         checkoutToSubdirectory 'java-client-api'
     }
 
+    parameters {
+        booleanParam(
+            name: 'CONFIRM_PUBLISH',
+            defaultValue: false,
+            description: 'Confirm publishing a test artifact to the global publish URL'
+        )
+    }
+
     environment {
         JAVA_HOME = '/home/builder/java/jdk-17.0.2'
     }
 
     stages {
-        stage('Check publishing configuration') {
+        stage('Publish test artifact') {
             steps {
+                script {
+                    if (!params.CONFIRM_PUBLISH) {
+                        error('Select CONFIRM_PUBLISH before running this test.')
+                    }
+                }
+
                 writeFile file: 'check-publishing.gradle', text: '''
                     gradle.projectsEvaluated {
                         def url = System.getenv('ORG_GRADLE_PROJECT_publishUrl')
                         def user = System.getenv('ORG_GRADLE_PROJECT_mavenUser')
                         def password = System.getenv('ORG_GRADLE_PROJECT_mavenPassword')
+                        def testVersion = System.getenv('TEST_PUBLISH_VERSION')
 
-                        if (!url || !user || !password) {
-                            throw new GradleException('URL or credentials are missing')
+                        if (!url || !user || !password || !testVersion) {
+                            throw new GradleException('URL, credentials or test version are missing')
                         }
 
-                        [':marklogic-client-api', ':ml-development-tools'].each { path ->
-                            def project = gradle.rootProject.findProject(path)
-                            if (project == null) {
-                                throw new GradleException("Project not found: ${path}")
-                            }
-
-                            def repositories = project.publishing.repositories
-                                .withType(org.gradle.api.artifacts.repositories.MavenArtifactRepository)
-
-                            def repo = repositories.find {
-                                it.url != null &&
-                                it.url.toString().replaceAll('/+$', '') ==
-                                    url.replaceAll('/+$', '')
-                            }
-
-                            if (repo == null ||
-                                repo.credentials.username != user ||
-                                repo.credentials.password != password) {
-                                throw new GradleException("Configuration mismatch: ${path}")
-                            }
-
-                            println "Configuration matches: ${path}"
+                        def project = gradle.rootProject.findProject(':marklogic-client-api')
+                        if (project == null) {
+                            throw new GradleException('Java client project not found')
                         }
+
+                        def repo = project.publishing.repositories
+                            .withType(org.gradle.api.artifacts.repositories.MavenArtifactRepository)
+                            .findByName('maven')
+
+                        if (repo == null || repo.url == null ||
+                            repo.url.toString().replaceAll('/+$', '') != url.replaceAll('/+$', '') ||
+                            repo.credentials.username != user ||
+                            repo.credentials.password != password) {
+                            throw new GradleException('Publishing configuration mismatch')
+                        }
+
+                        def publication = project.publishing.publications.findByName('mainJava')
+                        if (publication == null || publication.version != testVersion) {
+                            throw new GradleException('Test publication version mismatch')
+                        }
+
+                        println 'Publishing configuration matches'
                     }
                 '''
 
@@ -58,10 +72,15 @@ pipeline {
                             set -e
                             set +x
                             export PATH="$JAVA_HOME/bin:$PATH"
-                            export GRADLE_USER_HOME="$(mktemp -d "$WORKSPACE/gradle-check-${BUILD_NUMBER}-XXXXXX")"
+                            export GRADLE_USER_HOME="$(mktemp -d "$WORKSPACE/gradle-publish-test-${BUILD_NUMBER}-XXXXXX")"
+                            export TEST_PUBLISH_VERSION="0.0.0-jenkins-test-${BUILD_NUMBER}-SNAPSHOT"
+
+                            echo "Test version: $TEST_PUBLISH_VERSION"
 
                             ./gradlew --no-daemon \
-                                -I "$WORKSPACE/check-publishing.gradle" help
+                                -I "$WORKSPACE/check-publishing.gradle" \
+                                -Pversion="$TEST_PUBLISH_VERSION" \
+                                :marklogic-client-api:publishMainJavaPublicationToMavenRepository
                         '''
                     }
                 }
