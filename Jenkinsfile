@@ -181,51 +181,58 @@ pipeline {
 
 		stage('publish') {
 			when {
-				branch 'develop'
-				not {
-					expression { return params.regressions }
-				}
+					not {
+							expression { return params.regressions }
+					}
 			}
+
 			steps {
-				withCredentials([
-					string(credentialsId: 'MLBUILD_USER', variable: 'DMC_USER'),
-					string(credentialsId: 'MLBUILD_PASSWORD', variable: 'DMC_PASSWORD'),
-					usernamePassword(
-						credentialsId: 'ml-maven-artifactory-publish',
-						usernameVariable: 'ORG_GRADLE_PROJECT_mavenUser',
-						passwordVariable: 'ORG_GRADLE_PROJECT_mavenPassword'
-					)
-				]) {
-					sh label: 'publish', script: '''#!/bin/bash
-						set -e
-						set +x
-						: "${ORG_GRADLE_PROJECT_publishUrl:?Global publish URL is missing}"
-						: "${ORG_GRADLE_PROJECT_mavenUser:?Maven username is missing}"
-						: "${ORG_GRADLE_PROJECT_mavenPassword:?Maven password is missing}"
-						export JAVA_HOME="$JAVA_HOME_DIR"
-						GRADLE_USER_HOME="$(mktemp -d "$WORKSPACE/gradle-publish-${BUILD_NUMBER}-XXXXXX")"
-						export GRADLE_USER_HOME
-						export PATH="$GRADLE_USER_HOME:$JAVA_HOME/bin:$PATH"
-						cd java-client-api
-						./gradlew publish
-				'''
-				}
+					withCredentials([
+							string(credentialsId: 'MLBUILD_USER', variable: 'DMC_USER'),
+							string(credentialsId: 'MLBUILD_PASSWORD', variable: 'DMC_PASSWORD'),
+							usernamePassword(
+									credentialsId: 'ml-maven-artifactory-publish',
+									usernameVariable: 'ORG_GRADLE_PROJECT_mavenUser',
+									passwordVariable: 'ORG_GRADLE_PROJECT_mavenPassword'
+							)
+					]) {
+							sh label: 'publish', script: '''#!/bin/bash
+									set -e
+									set +x
+
+									: "${ORG_GRADLE_PROJECT_publishUrl:?Global publish URL is missing}"
+									: "${ORG_GRADLE_PROJECT_mavenUser:?Maven username is missing}"
+									: "${ORG_GRADLE_PROJECT_mavenPassword:?Maven password is missing}"
+
+									export JAVA_HOME="$JAVA_HOME_DIR"
+									GRADLE_USER_HOME="$(mktemp -d "$WORKSPACE/gradle-publish-${BUILD_NUMBER}-XXXXXX")"
+									export GRADLE_USER_HOME
+									export PATH="$GRADLE_USER_HOME:$JAVA_HOME/bin:$PATH"
+
+									cd java-client-api
+									TEST_VERSION="0.0.0-jenkins-test-${BUILD_NUMBER}-SNAPSHOT"
+
+									./gradlew -Pversion="$TEST_VERSION" :marklogic-client-api:publishMainJavaPublicationToMavenRepository
+									./gradlew --refresh-dependencies -Pversion="$TEST_VERSION" publish
+							'''
+					}
 			}
+
 			post {
-				always {
-					sh label: 'generate-javadoc', script: '''#!/bin/bash
-						export JAVA_HOME=$JAVA_HOME_DIR
-						export GRADLE_USER_HOME=$WORKSPACE/$GRADLE_DIR
-						export PATH=$GRADLE_USER_HOME:$JAVA_HOME/bin:$PATH
-						cd java-client-api
-						./gradlew javadoc
-						echo "Zipping javadocs for easy download..."
-						cd marklogic-client-api/build/docs
-						zip -r javadoc.zip javadoc/
-						mv javadoc.zip $WORKSPACE/
-	        '''
-					archiveArtifacts artifacts: 'javadoc.zip', fingerprint: true
-				}
+					always {
+							sh label: 'generate-javadoc', script: '''#!/bin/bash
+									export JAVA_HOME=$JAVA_HOME_DIR
+									export GRADLE_USER_HOME=$WORKSPACE/$GRADLE_DIR
+									export PATH=$GRADLE_USER_HOME:$JAVA_HOME/bin:$PATH
+									cd java-client-api
+									./gradlew javadoc
+									echo "Zipping javadocs for easy download..."
+									cd marklogic-client-api/build/docs
+									zip -r javadoc.zip javadoc/
+									mv javadoc.zip $WORKSPACE/
+							'''
+							archiveArtifacts artifacts: 'javadoc.zip', fingerprint: true
+					}
 			}
 		}
 
