@@ -1,5 +1,5 @@
-
- Progress MarkLogic Java Client 8.2.0                                                                  Updated August 2026
+﻿
+ Progress MarkLogic Java Client API 8.2.1                                                              Updated December 2026
 
  ----------------------------------------------------------------------------------------------------------------------------
  NOTICES REPORT
@@ -28,8 +28,8 @@
   GENERATIVE ARTIFICIAL INTELLIGENCE INTEGRATION
   If the Software documentation specifies integration with some form of generative artificial intelligence (AI), then the
   Software will include a configuration to connect to AI. You acknowledge that a separate license or subscription access
-  to AI governed by the terms and conditions of a license agreement from AI licensor will be required for use and access of
-  AI capabilities integrated with the Software. You will be responsible to comply with the terms of such license agreement
+  to AI governed by the terms and conditions of a license agreement from AI licensor will be required for use and access
+  of AI capabilities integrated with the Software. You will be responsible to comply with the terms of such license agreement
   for a valid use of AI. You acknowledge and accept that Progress is not a party to the license agreement between You
   and AI licensor for AI use, and as a result Progress does not have any control over AI and its availability, and Progress
   disclaims any and all liabilities for any output, error, damages, loss, etc., or any other result of Your use of AI
@@ -59,15 +59,16 @@ Components:
 | -------------------------------------- | ------------------------------------- | ---------------------------------------- |
 |               Component                |                Origin                 |                 License                  |
 | -------------------------------------- | ------------------------------------- | ---------------------------------------- |
-| Angus Activation Registries 2.0.3      |                                       | Eclipse Distribution License - v 1.0     |
+| Angus Activation Registries 2.0.3      | https://github.com/eclipse-ee4j/angus | Eclipse Distribution License - v 1.0     |
+|                                        |   -activation/angus-activation        |                                          |
 | Apache Commons Collections 4.5.0       | http://commons.apache.org/proper/comm | Apache License 2.0                       |
 |                                        |   ons-collections/                    |                                          |
 | Apache Commons Lang 3.20.0             | https://github.com/apache/commons-lan | Apache License 2.0                       |
 |                                        |   g                                   |                                          |
 | Apache Commons Text 1.13.1             | https://github.com/apache/commons-tex | Apache License 2.0                       |
 |                                        |   t                                   |                                          |
-| dom4j                                  | flexible XML framework for Java 2.2.0 | http://dom4j.github.io/ : BSD 3-clause   |
-|                                        |                                       |   "New" or "Revised" License             |
+| dom4j  flexible XML framework for      | http://dom4j.github.io/               | BSD 3-clause "New" or "Revised" License  |
+|   Java 2.2.0                           |                                       |                                          |
 | error-prone annotations 2.41.0         | https://github.com/google/error-prone | Apache License 2.0                       |
 |                                        |   /tree/master/annotations            |                                          |
 | googlegson 2.13.2                      | https://github.com/google/gson        | Apache License 2.0                       |
@@ -78,88 +79,109 @@ Components:
 |   4.1.2                                |   -commons-runtime/                   |                                          |
 | jackson-annotations 2.22               | https://github.com/FasterXML/jackson- | Apache License 2.0                       |
 |                                        |   annotations                         |                                          |
-| jackson-bom 2.22.1                     |                                       | Apache License 2.0                       |
-| jackson-core 2.22.1                    | https://github.com/FasterXML/jackson- | Apache License 2.0                       |
+| jackson-bom 2.22.4                     | https://github.com/FasterXML/jackson- | Apache License 2.0                       |
+|                                        |   bom                                 |                                          |
+| jackson-core 2.22.4                    | https://github.com/FasterXML/jackson- | Apache License 2.0                       |
 |                                        |   core                                |                                          |
-| jackson-databind 2.22.1                | https://github.com/FasterXML/jackson- | Apache License 2.0                       |
+| jackson-databind 2.22.4                | https://github.com/FasterXML/jackson- | Apache License 2.0                       |
 |                                        |   databind                            |                                          |
-| jackson-dataformat-csv 2.22.1          | http://wiki.fasterxml.com/JacksonExte | Apache License 2.0                       |
+| jackson-dataformat-csv 2.22.4          | http://wiki.fasterxml.com/JacksonExte | Apache License 2.0                       |
 |                                        |   nsionCSV                            |                                          |
-| jackson-dataformat-yaml 2.22.1         | https://github.com/FasterXML/jackson- | Apache License 2.0                       |
+| jackson-dataformat-yaml 2.22.4         | https://github.com/FasterXML/jackson- | Apache License 2.0                       |
 |                                        |   dataformat-yaml                     |                                          |
-| jackson-module-kotlin 2.22.1           | https://github.com/FasterXML/jackson- | Apache License 2.0                       |
+| jackson-module-kotlin 2.22.4           | https://github.com/FasterXML/jackson- | Apache License 2.0                       |
 |                                        |   module-kotlin                       |                                          |
 | Jakarta Activation 2.0.1               | https://eclipse-ee4j.github.io/jaf/   | BSD 3-clause "New" or "Revised" License  |
 | Jakarta Activation API 2.1.4           | https://eclipse-ee4j.github.io/jaf/   | Eclipse Distribution License - v 1.0     |
-| Jakarta Annotations API 2.1.1          |                                       | Eclipse Public License 2.0               |
+| Jakarta Annotations API 2.1.1          | https://projects.eclipse.org/projects | Eclipse Public License 2.0               |
+|                                        |   /ee4j.ca                            |                                          |
 | Jakarta Mail 2.0.2                     | https://javaee.github.io/javamail/    | Eclipse Public License 2.0               |
-| jakarta.xml.bind:jakarta.xml.bind-api  | https://github.com/jakartaee/jaxb-api | Eclipse Distribution License - v 1.0     |
+| jakarta.xml.bind jakarta.xml.bind-api  | https://github.com/jakartaee/jaxb-api | Eclipse Distribution License - v 1.0     |
 |   4.0.5                                |                                       |                                          |
 | java-json-canonicalization 1.1         | https://github.com/erdtman/java-json- | Apache License 2.0                       |
 |                                        |   canonicalization                    |                                          |
 | Java Servlet API 6.0.0                 | http://servlet-spec.java.net          | Eclipse Public License 2.0               |
 | JAXB CORE 4.0.6                        | http://jaxb.java.net/                 | Eclipse Distribution License - v 1.0     |
-| JAXB Runtime 4.0.6                     |                                       | Eclipse Distribution License - v 1.0     |
+| JAXB Runtime 4.0.6                     | https://mvnrepository.com/artifact/or | Eclipse Distribution License - v 1.0     |
+|                                        |   g.glassfish.jaxb/jaxb-runtime       |                                          |
 | JBoss Logging 3 3.6.1.Final            | http://www.jboss.org                  | Apache License 2.0                       |
 | jboss-threads 3.7.0.Final              | http://www.jboss.org                  | Apache License 2.0                       |
 | JDOM 2.0.6.1                           | http://www.jdom.org/                  | Jdom License                             |
 | Jetbrains annotations 13.0             | http://www.jetbrains.org              | Apache License 2.0                       |
 | JsonSchemaValidator 1.0.88             |                                       | Apache License 2.0                       |
-| Kotlin 2.4.10                          | http://kotlin.jetbrains.org           | Apache License 2.0                       |
-| Kotlin Build Tools Api 2.4.0           |                                       | Apache License 2.0                       |
-| Kotlin Build Tools Api 2.4.10          |                                       | Apache License 2.0                       |
-| Kotlin Build Tools Compat 2.4.10       |                                       | Apache License 2.0                       |
+| Kotlin 2.4.20                          | http://kotlin.jetbrains.org           | Apache License 2.0                       |
+| Kotlin Build Tools Api 2.4.0           | https://mvnrepository.com/artifact/or | Apache License 2.0                       |
+|                                        |   g.jetbrains.kotlin/kotlin-build-too |                                          |
+|                                        |   ls-api                              |                                          |
+| Kotlin Build Tools Api 2.4.20          | https://mvnrepository.com/artifact/or | Apache License 2.0                       |
+|                                        |   g.jetbrains.kotlin/kotlin-build-too |                                          |
+|                                        |   ls-api                              |                                          |
+| Kotlin Build Tools Compat 2.4.20       | https://kotlinlang.org/               | Apache License 2.0                       |
 | Kotlin Build Tools Cri Impl 2.4.0      |                                       | Apache License 2.0                       |
-| Kotlin Build Tools Impl 2.4.0          |                                       | Apache License 2.0                       |
-| Kotlin Build Tools Impl 2.4.10         |                                       | Apache License 2.0                       |
+| Kotlin Build Tools Cri Impl 2.4.20     |                                       | Apache License 2.0                       |
+| Kotlin Build Tools Impl 2.4.0          | https://kotlinlang.org/               | Apache License 2.0                       |
+| Kotlin Build Tools Impl 2.4.20         | https://kotlinlang.org/               | Apache License 2.0                       |
 | kotlin-compiler 2.4.0                  | http://kotlin.jetbrains.org/tools/kot | Apache License 2.0                       |
 |                                        |   lin-compiler/                       |                                          |
-| kotlin-compiler 2.4.10                 | http://kotlin.jetbrains.org/tools/kot | Apache License 2.0                       |
+| kotlin-compiler 2.4.20                 | http://kotlin.jetbrains.org/tools/kot | Apache License 2.0                       |
 |                                        |   lin-compiler/                       |                                          |
-| kotlin-compiler-runner 2.4.0           |                                       | Apache License 2.0                       |
-| kotlin-daemon-client 2.4.0             |                                       | Apache License 2.0                       |
+| kotlin-compiler-runner 2.4.0           | https://mvnrepository.com/artifact/or | Apache License 2.0                       |
+|                                        |   g.jetbrains.kotlin/kotlin-compiler- |                                          |
+|                                        |   runner                              |                                          |
+| kotlin-compiler-runner 2.4.20          | https://mvnrepository.com/artifact/or | Apache License 2.0                       |
+|                                        |   g.jetbrains.kotlin/kotlin-compiler- |                                          |
+|                                        |   runner                              |                                          |
+| kotlin-daemon-client 2.4.0             | http://kotlinlang.org/tools/kotlin-da | Apache License 2.0                       |
+|                                        |   emon-client                         |                                          |
+| kotlin-daemon-client 2.4.20            | http://kotlinlang.org/tools/kotlin-da | Apache License 2.0                       |
+|                                        |   emon-client                         |                                          |
 | kotlin-reflect 1.6.10                  | https://kotlinlang.org/               | Apache License 2.0                       |
 | kotlin-reflect 2.1.21                  | https://kotlinlang.org/               | Apache License 2.0                       |
-| kotlin-script-runtime 2.4.0            |                                       | Apache License 2.0                       |
-| kotlin-script-runtime 2.4.10           |                                       | Apache License 2.0                       |
-| Kotlin Tooling Core 2.4.10             |                                       | Apache License 2.0                       |
+| kotlin-script-runtime 2.4.0            | http://kotlinlang.org/kotlin-script-r | Apache License 2.0                       |
+|                                        |   untime/                             |                                          |
+| kotlin-script-runtime 2.4.20           | http://kotlinlang.org/kotlin-script-r | Apache License 2.0                       |
+|                                        |   untime/                             |                                          |
+| Kotlin Tooling Core 2.4.20             | https://mvnrepository.com/artifact/or | Apache License 2.0                       |
+|                                        |   g.jetbrains.kotlin/kotlin-tooling-c |                                          |
+|                                        |   ore                                 |                                          |
 | kotlinxcoroutines 1.8.0                | https://github.com/Kotlin/kotlinx.cor | Apache License 2.0                       |
 |                                        |   outines                             |                                          |
 | Logback 1.5.37                         | http://logback.qos.ch/                | Eclipse Public License 2.0               |
-| MarkLogic Java Client API 8.1.0        |                                       | Apache License 2.0                       |
-| marklogic/java-client-api 8.1.0        |                                       | Apache License 2.0                       |
-| okhttp 5.4.0                           |                                       | Apache License 2.0                       |
-| OkHttp 5.4.0                           | https://github.com/square/okhttp      | Apache License 2.0                       |
+| marklogic/java-client-api 8.2.0        |                                       | Apache License 2.0                       |
+| OkHttp 5.5.1                           | https://github.com/square/okhttp      | Apache License 2.0                       |
 | okhttp-digest 3.1.1                    |                                       | Apache License 2.0                       |
-| OkHttp Logging Interceptor 5.4.0       |                                       | Apache License 2.0                       |
-| OkIO 3.17.0                            | https://github.com/square/OkIO        | Apache License 2.0                       |
+| OkIO 3.18.1                            | https://github.com/square/OkIO        | Apache License 2.0                       |
 | opencsv 5.12.0                         | http://opencsv.sourceforge.net/       | Apache License 2.0                       |
-| org.jetbrains.kotlin:kotlin-daemon-emb |                                       | Apache License 2.0                       |
-|   eddable 2.4.0                        |                                       |                                          |
-| org.jetbrains.kotlin:kotlin-daemon-emb |                                       | Apache License 2.0                       |
-|   eddable 2.4.10                       |                                       |                                          |
-| org.jetbrains.kotlin:kotlin-klib-commo |                                       | Apache License 2.0                       |
-|   nizer-embeddable 2.4.10              |                                       |                                          |
-| org.jetbrains.kotlin:kotlin-scripting- |                                       | Apache License 2.0                       |
-|   common 2.4.10                        |                                       |                                          |
-| org.jetbrains.kotlin:kotlin-scripting- |                                       | Apache License 2.0                       |
-|   compiler-embeddable 2.4.10           |                                       |                                          |
-| org.jetbrains.kotlin:kotlin-scripting- |                                       | Apache License 2.0                       |
-|   compiler-impl-embeddable 2.4.10      |                                       |                                          |
-| org.jetbrains.kotlin:kotlin-scripting- |                                       | Apache License 2.0                       |
-|   jvm 2.4.10                           |                                       |                                          |
+| org.jetbrains.kotlin                   | https://kotlinlang.org/               | Apache License 2.0                       |
+|   kotlin-daemon-embeddable 2.4.0       |                                       |                                          |
+| org.jetbrains.kotlin                   | https://kotlinlang.org/               | Apache License 2.0                       |
+|   kotlin-daemon-embeddable 2.4.20      |                                       |                                          |
+| org.jetbrains.kotlin                   | https://kotlinlang.org/               | Apache License 2.0                       |
+|   kotlin-klib-commonizer-embeddable    |                                       |                                          |
+|   2.4.20                               |                                       |                                          |
+| org.jetbrains.kotlin                   | https://kotlinlang.org/               | Apache License 2.0                       |
+|   kotlin-scripting-common 2.4.20       |                                       |                                          |
+| org.jetbrains.kotlin                   | https://kotlinlang.org/               | Apache License 2.0                       |
+|   kotlin-scripting-compiler-embeddable |                                       |                                          |
+|   2.4.20                               |                                       |                                          |
+| org.jetbrains.kotlin                   | https://kotlinlang.org/               | Apache License 2.0                       |
+|   kotlin-scripting-compiler-impl-embed |                                       |                                          |
+|   dable 2.4.20                         |                                       |                                          |
+| org.jetbrains.kotlin                   | https://kotlinlang.org/               | Apache License 2.0                       |
+|   kotlin-scripting-jvm 2.4.20          |                                       |                                          |
 | SLF4J API Module 2.0.17                | http://www.slf4j.org                  | MIT License                              |
 | SLF4J API Module 2.0.9                 | http://www.slf4j.org                  | MIT License                              |
-| SmallRye Common                        | Annotations 2.6.0                     | Apache License 2.0                       |
-| SmallRye Common                        | Constraints 2.6.0                     | Apache License 2.0                       |
-| SmallRye Common                        | CPU 2.6.0                             | Apache License 2.0                       |
-| SmallRye Common                        | Expressions 2.4.0                     | Apache License 2.0                       |
-| SmallRye Common                        | Functions 2.6.0                       | Apache License 2.0                       |
-| SmallRye Common                        | Net 2.4.0                             | Apache License 2.0                       |
-| SmallRye Common                        | OS 2.4.0                              | Apache License 2.0                       |
-| SmallRye Common                        | References 2.4.0                      | Apache License 2.0                       |
+| SmallRye Common  Annotations 2.6.0     |                                       | Apache License 2.0                       |
+| SmallRye Common  Constraints 2.6.0     |                                       | Apache License 2.0                       |
+| SmallRye Common  CPU 2.6.0             |                                       | Apache License 2.0                       |
+| SmallRye Common  Expressions 2.4.0     |                                       | Apache License 2.0                       |
+| SmallRye Common  Functions 2.6.0       |                                       | Apache License 2.0                       |
+| SmallRye Common  Net 2.4.0             |                                       | Apache License 2.0                       |
+| SmallRye Common  OS 2.4.0              |                                       | Apache License 2.0                       |
+| SmallRye Common  References 2.4.0      |                                       | Apache License 2.0                       |
 | SnakeYAML 2.5                          | http://code.google.com/p/snakeyaml/   | Apache License 2.0                       |
-| TXW2 Runtime 4.0.6                     |                                       | Eclipse Distribution License - v 1.0     |
+| TXW2 Runtime 4.0.6                     | https://mvnrepository.com/artifact/or | Eclipse Distribution License - v 1.0     |
+|                                        |   g.glassfish.jaxb/txw2               |                                          |
 | undertow 2.3.24                        | https://github.com/undertow-io/undert | Apache License 2.0                       |
 |                                        |   ow                                  |                                          |
 | Undertow Servlet 2.3.24.Final          | http://www.jboss.org/undertow-parent/ | Apache License 2.0                       |
@@ -177,7 +199,7 @@ License Data and Text:
 -------------------------------------------------------------------------------------------------------------------------
 
 Apache License 2.0
-(Apache Commons Collections 4.5.0, Apache Commons Lang 3.20.0, Apache Commons Text 1.13.1, error-prone annotations 2.41.0, googlegson 2.13.2, Internet Time Utility 1.7.0, jackson-annotations 2.22, jackson-bom 2.22.1, jackson-core 2.22.1, jackson-databind 2.22.1, jackson-dataformat-csv 2.22.1, jackson-dataformat-yaml 2.22.1, jackson-module-kotlin 2.22.1, java-json-canonicalization 1.1, JBoss Logging 3 3.6.1.Final, jboss-threads 3.7.0.Final, Jetbrains annotations 13.0, JsonSchemaValidator 1.0.88, Kotlin 2.4.10, Kotlin Build Tools Api 2.4.0, Kotlin Build Tools Api 2.4.10, Kotlin Build Tools Compat 2.4.10, Kotlin Build Tools Cri Impl 2.4.0, Kotlin Build Tools Impl 2.4.0, Kotlin Build Tools Impl 2.4.10, Kotlin Tooling Core 2.4.10, kotlin-compiler 2.4.0, kotlin-compiler 2.4.10, kotlin-compiler-runner 2.4.0, kotlin-daemon-client 2.4.0, kotlin-reflect 1.6.10, kotlin-reflect 2.1.21, kotlin-script-runtime 2.4.0, kotlin-script-runtime 2.4.10, kotlinxcoroutines 1.8.0, MarkLogic Java Client API 8.1.0, marklogic/java-client-api 8.1.0, OkHttp 5.4.0, OkHttp Logging Interceptor 5.4.0, okhttp-digest 3.1.1, OkIO 3.17.0, opencsv 5.12.0, org.jetbrains.kotlin:kotlin-daemon-embeddable 2.4.0, org.jetbrains.kotlin:kotlin-daemon-embeddable 2.4.10, org.jetbrains.kotlin:kotlin-klib-commonizer-embeddable 2.4.10, org.jetbrains.kotlin:kotlin-scripting-common 2.4.10, org.jetbrains.kotlin:kotlin-scripting-compiler-embeddable 2.4.10, org.jetbrains.kotlin:kotlin-scripting-compiler-impl-embeddable 2.4.10, org.jetbrains.kotlin:kotlin-scripting-jvm 2.4.10, SmallRye Common: Annotations 2.6.0, SmallRye Common: Constraints 2.6.0, SmallRye Common: CPU 2.6.0, SmallRye Common: Expressions 2.4.0, SmallRye Common: Functions 2.6.0, SmallRye Common: Net 2.4.0, SmallRye Common: OS 2.4.0, SmallRye Common: References 2.4.0, SnakeYAML 2.5, undertow 2.3.24, Undertow Servlet 2.3.24.Final, WildFly Client Configuration 1.0.1.Final, wildfly-common 1.5.4.Final, wildfly-common 2.0.0, xnio 3.8.16.Final, Zero-allocation Hashing 2026.0)
+(Apache Commons Collections 4.5.0, Apache Commons Lang 3.20.0, Apache Commons Text 1.13.1, error-prone annotations 2.41.0, googlegson 2.13.2, Internet Time Utility 1.7.0, jackson-annotations 2.22, jackson-bom 2.22.4, jackson-core 2.22.4, jackson-databind 2.22.4, jackson-dataformat-csv 2.22.4, jackson-dataformat-yaml 2.22.4, jackson-module-kotlin 2.22.4, java-json-canonicalization 1.1, JBoss Logging 3 3.6.1.Final, jboss-threads 3.7.0.Final, Jetbrains annotations 13.0, JsonSchemaValidator 1.0.88, Kotlin 2.4.20, Kotlin Build Tools Api 2.4.0, Kotlin Build Tools Api 2.4.20, Kotlin Build Tools Compat 2.4.20, Kotlin Build Tools Cri Impl 2.4.0, Kotlin Build Tools Cri Impl 2.4.20, Kotlin Build Tools Impl 2.4.0, Kotlin Build Tools Impl 2.4.20, Kotlin Tooling Core 2.4.20, kotlin-compiler 2.4.0, kotlin-compiler 2.4.20, kotlin-compiler-runner 2.4.0, kotlin-compiler-runner 2.4.20, kotlin-daemon-client 2.4.0, kotlin-daemon-client 2.4.20, kotlin-reflect 1.6.10, kotlin-reflect 2.1.21, kotlin-script-runtime 2.4.0, kotlin-script-runtime 2.4.20, kotlinxcoroutines 1.8.0, marklogic/java-client-api 8.2.0, OkHttp 5.5.1, okhttp-digest 3.1.1, OkIO 3.18.1, opencsv 5.12.0, org.jetbrains.kotlin:kotlin-daemon-embeddable 2.4.0, org.jetbrains.kotlin:kotlin-daemon-embeddable 2.4.20, org.jetbrains.kotlin:kotlin-klib-commonizer-embeddable 2.4.20, org.jetbrains.kotlin:kotlin-scripting-common 2.4.20, org.jetbrains.kotlin:kotlin-scripting-compiler-embeddable 2.4.20, org.jetbrains.kotlin:kotlin-scripting-compiler-impl-embeddable 2.4.20, org.jetbrains.kotlin:kotlin-scripting-jvm 2.4.20, SmallRye Common: Annotations 2.6.0, SmallRye Common: Constraints 2.6.0, SmallRye Common: CPU 2.6.0, SmallRye Common: Expressions 2.4.0, SmallRye Common: Functions 2.6.0, SmallRye Common: Net 2.4.0, SmallRye Common: OS 2.4.0, SmallRye Common: References 2.4.0, SnakeYAML 2.5, undertow 2.3.24, Undertow Servlet 2.3.24.Final, WildFly Client Configuration 1.0.1.Final, wildfly-common 1.5.4.Final, wildfly-common 2.0.0, xnio 3.8.16.Final, Zero-allocation Hashing 2026.0)
 
 Apache License
 Version 2.0, January 2004
