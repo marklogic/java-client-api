@@ -189,13 +189,23 @@ pipeline {
 			steps {
 				withCredentials([
 					string(credentialsId: 'MLBUILD_USER', variable: 'DMC_USER'),
-					string(credentialsId: 'MLBUILD_PASSWORD', variable: 'DMC_PASSWORD')
+					string(credentialsId: 'MLBUILD_PASSWORD', variable: 'DMC_PASSWORD'),
+					usernamePassword(
+						credentialsId: 'ml-maven-artifactory-publish',
+						usernameVariable: 'ORG_GRADLE_PROJECT_mavenUser',
+						passwordVariable: 'ORG_GRADLE_PROJECT_mavenPassword'
+					)
 				]) {
 					sh label: 'publish', script: '''#!/bin/bash
-						export JAVA_HOME=$JAVA_HOME_DIR
-						export GRADLE_USER_HOME=$WORKSPACE/$GRADLE_DIR
-						export PATH=$GRADLE_USER_HOME:$JAVA_HOME/bin:$PATH
-						cp ~/.gradle/gradle.properties $GRADLE_USER_HOME;
+						set -e
+						set +x
+						: "${ORG_GRADLE_PROJECT_publishUrl:?Global publish URL is missing}"
+						: "${ORG_GRADLE_PROJECT_mavenUser:?Maven username is missing}"
+						: "${ORG_GRADLE_PROJECT_mavenPassword:?Maven password is missing}"
+						export JAVA_HOME="$JAVA_HOME_DIR"
+						GRADLE_USER_HOME="$(mktemp -d "$WORKSPACE/gradle-publish-${BUILD_NUMBER}-XXXXXX")"
+						export GRADLE_USER_HOME
+						export PATH="$GRADLE_USER_HOME:$JAVA_HOME/bin:$PATH"
 						cd java-client-api
 						./gradlew publish
 				'''
