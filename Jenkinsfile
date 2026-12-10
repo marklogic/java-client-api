@@ -181,6 +181,7 @@ pipeline {
 
 		stage('publish') {
 			when {
+					branch 'develop'
 					not {
 							expression { return params.regressions }
 					}
@@ -210,10 +211,7 @@ pipeline {
 									export PATH="$GRADLE_USER_HOME:$JAVA_HOME/bin:$PATH"
 
 									cd java-client-api
-									TEST_VERSION="0.0.0-jenkins-test-${BUILD_NUMBER}-SNAPSHOT"
-
-									./gradlew -Pversion="$TEST_VERSION" :marklogic-client-api:publishMainJavaPublicationToMavenRepository
-									./gradlew --refresh-dependencies -Pversion="$TEST_VERSION" publish
+									./gradlew publish
 							'''
 					}
 			}
