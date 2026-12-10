@@ -31,7 +31,17 @@ import java.util.concurrent.TimeUnit;
  */
 public abstract class OkHttpUtil {
 
-	final private static ConnectionPool connectionPool = new ConnectionPool();
+	// MarkLogic closes idle connections after 5 seconds ("Keep-Alive: timeout=5"), but OkHttp's default is to keep them
+	// for 5 minutes, and it only checks the health of a pooled connection before a POST/PUT once it has been idle for
+	// 10 seconds. A request with a one-shot body (e.g. a Reader) sent on a connection that MarkLogic has just closed
+	// fails and cannot be resent, so connections are dropped from the pool before MarkLogic would close them.
+	//
+	// The 4 seconds assume the default "keep alive timeout" of a MarkLogic app server, which is 5 seconds. An
+	// application that connects to an app server with a lower timeout, or through a load balancer that can keep
+	// connections open for longer, can replace this pool by passing an OkHttpClientConfigurator that calls
+	// OkHttpClient.Builder#connectionPool to DatabaseClientFactory#addConfigurator; configurators are applied after
+	// this pool is set.
+	final private static ConnectionPool connectionPool = new ConnectionPool(5, 4, TimeUnit.SECONDS);
 
 	@SuppressWarnings({"unchecked", "deprecation"})
 	public static OkHttpClient.Builder newOkHttpClientBuilder(String host, DatabaseClientFactory.SecurityContext securityContext,
