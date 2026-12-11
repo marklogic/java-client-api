@@ -1,5 +1,5 @@
 @Library('shared-libraries') _
-
+def publishGradleHome = null
 def getJavaHomePath() {
 	if (env.JAVA_VERSION == "JAVA21") {
 		return "/home/builder/java/jdk-21.0.1"
@@ -181,41 +181,72 @@ pipeline {
 
 		stage('publish') {
 			when {
-				branch 'develop'
-				not {
-					expression { return params.regressions }
-				}
+					branch 'develop'
+					not {
+							expression { return params.regressions }
+					}
 			}
 			steps {
-				withCredentials([
-					string(credentialsId: 'MLBUILD_USER', variable: 'DMC_USER'),
-					string(credentialsId: 'MLBUILD_PASSWORD', variable: 'DMC_PASSWORD')
-				]) {
-					sh label: 'publish', script: '''#!/bin/bash
-						export JAVA_HOME=$JAVA_HOME_DIR
-						export GRADLE_USER_HOME=$WORKSPACE/$GRADLE_DIR
-						export PATH=$GRADLE_USER_HOME:$JAVA_HOME/bin:$PATH
-						cp ~/.gradle/gradle.properties $GRADLE_USER_HOME;
-						cd java-client-api
-						./gradlew publish
-				'''
-				}
+					script {
+							publishGradleHome = sh(
+									script: 'mktemp -d "$WORKSPACE/gradle-publish-${BUILD_NUMBER}-XXXXXX"',
+									returnStdout: true
+							).trim()
+
+							withEnv(["GRADLE_USER_HOME=${publishGradleHome}"]) {
+									withCredentials([
+											string(credentialsId: 'MLBUILD_USER', variable: 'DMC_USER'),
+											string(credentialsId: 'MLBUILD_PASSWORD', variable: 'DMC_PASSWORD'),
+											usernamePassword(
+													credentialsId: 'ml-maven-artifactory-publish',
+													usernameVariable: 'ORG_GRADLE_PROJECT_mavenUser',
+													passwordVariable: 'ORG_GRADLE_PROJECT_mavenPassword'
+											)
+									]) {
+											sh label: 'publish', script: '''#!/bin/bash
+													set -e
+													set +x
+													: "${ORG_GRADLE_PROJECT_publishUrl:?Global publish URL is missing}"
+													: "${ORG_GRADLE_PROJECT_mavenUser:?Maven username is missing}"
+													: "${ORG_GRADLE_PROJECT_mavenPassword:?Maven password is missing}"
+													export JAVA_HOME="$JAVA_HOME_DIR"
+													export PATH="$GRADLE_USER_HOME:$JAVA_HOME/bin:$PATH"
+													cd java-client-api
+													./gradlew publish
+											'''
+									}
+							}
+					}
 			}
 			post {
-				always {
-					sh label: 'generate-javadoc', script: '''#!/bin/bash
-						export JAVA_HOME=$JAVA_HOME_DIR
-						export GRADLE_USER_HOME=$WORKSPACE/$GRADLE_DIR
-						export PATH=$GRADLE_USER_HOME:$JAVA_HOME/bin:$PATH
-						cd java-client-api
-						./gradlew javadoc
-						echo "Zipping javadocs for easy download..."
-						cd marklogic-client-api/build/docs
-						zip -r javadoc.zip javadoc/
-						mv javadoc.zip $WORKSPACE/
-	        '''
-					archiveArtifacts artifacts: 'javadoc.zip', fingerprint: true
-				}
+					always {
+							sh label: 'generate-javadoc', script: '''#!/bin/bash
+									export JAVA_HOME=$JAVA_HOME_DIR
+									export GRADLE_USER_HOME=$WORKSPACE/$GRADLE_DIR
+									export PATH=$GRADLE_USER_HOME:$JAVA_HOME/bin:$PATH
+									cd java-client-api
+									./gradlew javadoc
+									echo "Zipping javadocs for easy download..."
+									cd marklogic-client-api/build/docs
+									zip -r javadoc.zip javadoc/
+									mv javadoc.zip $WORKSPACE/
+							'''
+							archiveArtifacts artifacts: 'javadoc.zip', fingerprint: true
+					}
+					cleanup {
+							script {
+									if (publishGradleHome) {
+											withEnv(["PUBLISH_GRADLE_HOME=${publishGradleHome}"]) {
+													sh '''#!/bin/bash
+															set -e
+															rm -rf -- "$PUBLISH_GRADLE_HOME"
+															test ! -e "$PUBLISH_GRADLE_HOME"
+															echo "Temporary Gradle home removed"
+													'''
+											}
+									}
+							}
+					}
 			}
 		}
 
