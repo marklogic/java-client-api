@@ -2,14 +2,14 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-12-03T06:25:55Z",
+    "created": "2026-12-07T11:57:01Z",
     "creators": [
       "Organization: Progress Software Corporation",
       "Tool: Black Duck Hub - 2026.7.2"
     ],
     "licenseListVersion": "3.28"
   },
-  "name": "Java Client API-develop",
+  "name": "MarkLogic-DevExp-javaapi-8.2.1",
   "dataLicense": "CC0-1.0",
   "hasExtractedLicensingInfos": [
     {
@@ -23,21 +23,16 @@
       "name": "Eclipse Distribution License - v 1.0"
     }
   ],
-  "documentNamespace": "https://blackducksoftware.github.io/spdx/Java+Client+API-d2d7a846-48a2-4bb2-8210-5baea564d9bf",
+  "documentNamespace": "https://blackducksoftware.github.io/spdx/Java+Client+API-e22ab23c-d304-425b-9542-5f934ccb1e64",
   "packages": [
     {
       "SPDXID": "SPDXRef-package-150cb41e-ab27-4243-aa0f-af539733f0f9---1c2cfff6-ad22-4acb-b0d9-c0b786c74e2e",
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:org.glassfish.jaxb\\:jaxb_core:4.0.6:redhat00001:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:org.glassfish.jaxb\\:jaxb_core:4.0.6:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
+          "referenceCategory": "OTHER",
+          "referenceLocator": "2ae21118-5c65-43f4-8345-a58068af1b11",
+          "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "SECURITY",
@@ -45,24 +40,29 @@
           "referenceType": "cpe23Type"
         },
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "1c2cfff6-ad22-4acb-b0d9-c0b786c74e2e",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "2ae21118-5c65-43f4-8345-a58068af1b11",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.6",
-          "referenceType": "purl"
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.glassfish.jaxb\\:jaxb_core:4.0.6:redhat00001:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
         },
         {
           "referenceCategory": "OTHER",
           "referenceLocator": "49eb9538-1159-48df-91c4-5817d56e868d",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "1c2cfff6-ad22-4acb-b0d9-c0b786c74e2e",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.glassfish.jaxb\\:jaxb_core:4.0.6:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.6",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false,
@@ -83,14 +83,14 @@
           "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/com.sun.activation/jakarta.activation@2.0.1",
-          "referenceType": "purl"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "c1a55cab-2206-4388-8b43-003ccd28f9ff",
           "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.sun.activation/jakarta.activation@2.0.1",
+          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
@@ -117,6 +117,11 @@
         },
         {
           "referenceCategory": "OTHER",
+          "referenceLocator": "de5dd7b9-a257-4302-8ec8-796d438e4aa9",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "OTHER",
           "referenceLocator": "63bcf041-dc28-41b2-9339-0ff7fadd29f6",
           "referenceType": "BlackDuck-ComponentOrigin"
         },
@@ -124,11 +129,6 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "67cec645-6e5a-40a8-b14f-7084d0363f3a",
           "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "de5dd7b9-a257-4302-8ec8-796d438e4aa9",
-          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -145,13 +145,13 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "9ef92a0c-f59e-4322-9239-1932a65f7f51",
-          "referenceType": "BlackDuck-ComponentOrigin"
+          "referenceLocator": "931d702b-0e1e-4b38-8866-f9113945c64b",
+          "referenceType": "BlackDuck-ComponentVersion"
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "931d702b-0e1e-4b38-8866-f9113945c64b",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceLocator": "5bebc4c7-42b8-4542-81be-101a4fc4b402",
+          "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
@@ -160,8 +160,8 @@
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "5bebc4c7-42b8-4542-81be-101a4fc4b402",
-          "referenceType": "BlackDuck-Component"
+          "referenceLocator": "9ef92a0c-f59e-4322-9239-1932a65f7f51",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -177,11 +177,6 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.eclipse.angus/angus-activation@2.0.3",
-          "referenceType": "purl"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "5cd08ca1-88cc-49a9-a930-eab7af265d43",
           "referenceType": "BlackDuck-ComponentOrigin"
@@ -190,6 +185,11 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "f461f399-e1bc-4e87-a387-a9fd93fb7f4e",
           "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.eclipse.angus/angus-activation@2.0.3",
+          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
@@ -215,6 +215,11 @@
           "referenceType": "BlackDuck-ComponentVersion"
         },
         {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "19db58a5-f306-462f-9260-abbdc0ed9a27",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-compiler-runner@2.4.0",
           "referenceType": "purl"
@@ -223,11 +228,6 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "9c8e92b9-03e4-4b72-ac2e-31a53f7d5f34",
           "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "19db58a5-f306-462f-9260-abbdc0ed9a27",
-          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -243,9 +243,9 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-build-tools-api@2.4.0",
-          "referenceType": "purl"
+          "referenceCategory": "OTHER",
+          "referenceLocator": "ba8efef6-147d-4149-be3f-73903c0d8b69",
+          "referenceType": "BlackDuck-ComponentVersion"
         },
         {
           "referenceCategory": "OTHER",
@@ -258,9 +258,9 @@
           "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "ba8efef6-147d-4149-be3f-73903c0d8b69",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-build-tools-api@2.4.0",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false,
@@ -309,6 +309,11 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-compiler-embeddable@2.4.0",
+          "referenceType": "purl"
+        },
+        {
           "referenceCategory": "OTHER",
           "referenceLocator": "bce05c9f-d4db-4446-99ac-6c980c8ae2a5",
           "referenceType": "BlackDuck-ComponentOrigin"
@@ -317,11 +322,6 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "e9881c28-b70b-465d-8aea-8eeeba571c7a",
           "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-compiler-embeddable@2.4.0",
-          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
@@ -342,16 +342,6 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-reflect@2.1.21",
-          "referenceType": "purl"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "58eafd03-59bb-40a9-a0ee-06728c524014",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "12c16fde-4500-4076-8037-47be79fc3839",
           "referenceType": "BlackDuck-ComponentVersion"
@@ -360,6 +350,16 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "bbe44ca0-89f6-498a-b307-20a6061a3724",
           "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-reflect@2.1.21",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "58eafd03-59bb-40a9-a0ee-06728c524014",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -371,31 +371,13 @@
       "versionInfo": "2.1.21"
     },
     {
-      "SPDXID": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
-      "downloadLocation": "NOASSERTION",
-      "externalRefs": [
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "3696a101-d10e-4fd7-879a-4a2a853d0b6f",
-          "referenceType": "BlackDuck-Version"
-        }
-      ],
-      "filesAnalyzed": false,
-      "licenseConcluded": "(Apache-2.0)",
-      "licenseDeclared": "(Apache-2.0)",
-      "name": "Java Client API",
-      "originator": "Organization: Java Client API",
-      "supplier": "Organization: Progress Software",
-      "versionInfo": "develop"
-    },
-    {
       "SPDXID": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---150cb41e-ab27-4243-aa0f-af539733f0f9",
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "a55eb8af-ba71-4b4b-b282-e07d8a3a818f",
-          "referenceType": "BlackDuck-Component"
+          "referenceLocator": "e41b2d3f-1a77-4c05-a8c4-30e855302626",
+          "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
           "referenceCategory": "OTHER",
@@ -409,8 +391,8 @@
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "e41b2d3f-1a77-4c05-a8c4-30e855302626",
-          "referenceType": "BlackDuck-ComponentOrigin"
+          "referenceLocator": "a55eb8af-ba71-4b4b-b282-e07d8a3a818f",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -436,16 +418,6 @@
           "referenceType": "BlackDuck-Component"
         },
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/com.sun.mail/jakarta.mail@2.0.2",
-          "referenceType": "purl"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "2b68daf1-25a3-4d25-8d8c-8277e6c87d6f",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
           "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:maven_package:com.sun.mail\\:jakarta.mail:2.0.2:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
@@ -454,6 +426,16 @@
           "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:eclipse:jakarta_mail:2.0.2:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.sun.mail/jakarta.mail@2.0.2",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "2b68daf1-25a3-4d25-8d8c-8277e6c87d6f",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -469,16 +451,6 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "32b7770e-ab65-4739-8eaf-db435944dad1",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "1c15acec-9fc7-498d-94f1-d58aaa3da60e",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
           "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:htmlcleaner_project:htmlcleaner:2.29:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
@@ -487,6 +459,16 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/net.sourceforge.htmlcleaner/htmlcleaner@2.29",
           "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "32b7770e-ab65-4739-8eaf-db435944dad1",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "1c15acec-9fc7-498d-94f1-d58aaa3da60e",
+          "referenceType": "BlackDuck-ComponentVersion"
         },
         {
           "referenceCategory": "OTHER",
@@ -513,13 +495,13 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "24779de0-85af-4cd3-bf1c-dfb1a20640f7",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceLocator": "8975ab35-cc36-4808-9b28-aad0978516f5",
+          "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "c14fb968-27d9-4098-97e4-1f63348f0dd3",
-          "referenceType": "BlackDuck-Component"
+          "referenceLocator": "24779de0-85af-4cd3-bf1c-dfb1a20640f7",
+          "referenceType": "BlackDuck-ComponentVersion"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
@@ -528,8 +510,8 @@
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "8975ab35-cc36-4808-9b28-aad0978516f5",
-          "referenceType": "BlackDuck-ComponentOrigin"
+          "referenceLocator": "c14fb968-27d9-4098-97e4-1f63348f0dd3",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -545,11 +527,6 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "9c0920e4-104a-448e-8192-866544b75890",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
           "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:maven_package:org.apache.commons\\:commons-lang3:3.20.0:redhat00001:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
@@ -557,11 +534,6 @@
         {
           "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:maven_package:org.apache.commons\\:commons-lang3:3.20.0:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:redhat_package:commons-lang3:3.20.0:redhat00001:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         },
         {
@@ -575,6 +547,11 @@
           "referenceType": "BlackDuck-ComponentVersion"
         },
         {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "9c0920e4-104a-448e-8192-866544b75890",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/org.apache.commons/commons-lang3@3.20.0",
           "referenceType": "purl"
@@ -583,6 +560,11 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "11fb2d3b-82f2-4e8e-909d-f917f6392384",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:redhat_package:commons-lang3:3.20.0:redhat00001:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
         }
       ],
       "filesAnalyzed": false,
@@ -599,23 +581,23 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "281d1adf-bd3c-44c5-8d11-5eddda3fe5a5",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "006137d4-fcc9-47e9-9cae-f0f7e01d6794",
           "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/io.github.rburgst/okhttp-digest@3.1.1",
-          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
           "referenceLocator": "ba434487-abf9-4aac-86a3-10d0405caa05",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "281d1adf-bd3c-44c5-8d11-5eddda3fe5a5",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/io.github.rburgst/okhttp-digest@3.1.1",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false,
@@ -636,14 +618,14 @@
           "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/net.openhft/zero-allocation-hashing@2026.0",
-          "referenceType": "purl"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "2d3096bd-5e9d-48b9-9260-358f3555e5e1",
           "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/net.openhft/zero-allocation-hashing@2026.0",
+          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
@@ -674,14 +656,14 @@
           "referenceType": "BlackDuck-Component"
         },
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/com.fasterxml.jackson.module/jackson-module-kotlin@2.22.4",
-          "referenceType": "purl"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "e9a2fefb-3409-497b-a3c3-1527941d9780",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.fasterxml.jackson.module/jackson-module-kotlin@2.22.4",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false,
@@ -697,16 +679,6 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/com.networknt/json-schema-validator@1.0.88",
-          "referenceType": "purl"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "91ec6d48-86ab-4f5c-9758-6fbd9cdd9979",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "41086f06-25e0-4dbd-a187-ad6ded9cf242",
           "referenceType": "BlackDuck-ComponentVersion"
@@ -715,6 +687,16 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "cdfcb164-7e00-48f4-961d-5390dcba973d",
           "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.networknt/json-schema-validator@1.0.88",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "91ec6d48-86ab-4f5c-9758-6fbd9cdd9979",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -731,16 +713,6 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "d8bb4a43-c474-4e87-80f8-10ba5cc525f4",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "449f14f9-8bbd-45f8-a299-2cd1edd2212e",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "50bca935-34bc-4929-b6f0-036189498786",
           "referenceType": "BlackDuck-Component"
         },
@@ -753,6 +725,16 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/org.dom4j/dom4j@2.2.0",
           "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "d8bb4a43-c474-4e87-80f8-10ba5cc525f4",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "449f14f9-8bbd-45f8-a299-2cd1edd2212e",
+          "referenceType": "BlackDuck-ComponentVersion"
         }
       ],
       "filesAnalyzed": false,
@@ -767,21 +749,6 @@
       "SPDXID": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---4e6e1fe3-ebbf-4131-b84c-16b686423db4",
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:square:okhttp:5.5.1:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okhttp3\\:okhttp:5.5.1:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:squareup:okhttp3:5.5.1:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
         {
           "referenceCategory": "OTHER",
           "referenceLocator": "4e6e1fe3-ebbf-4131-b84c-16b686423db4",
@@ -801,6 +768,21 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "6037010c-072c-4b5f-9775-c113d1ae2f12",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:square:okhttp:5.5.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okhttp3\\:okhttp:5.5.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:squareup:okhttp3:5.5.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
         }
       ],
       "filesAnalyzed": false,
@@ -816,9 +798,9 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-build-tools-impl@2.4.20",
-          "referenceType": "purl"
+          "referenceCategory": "OTHER",
+          "referenceLocator": "c14fb968-27d9-4098-97e4-1f63348f0dd3",
+          "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "OTHER",
@@ -831,9 +813,9 @@
           "referenceType": "BlackDuck-ComponentVersion"
         },
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "c14fb968-27d9-4098-97e4-1f63348f0dd3",
-          "referenceType": "BlackDuck-Component"
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-build-tools-impl@2.4.20",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false,
@@ -849,24 +831,9 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/com.google.code.gson/gson@2.13.2",
-          "referenceType": "purl"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "5268f229-3e37-4068-ad3a-18f0bfbf8b34",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "5971db30-f8ef-4f17-a90c-ce487d963258",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "58ff2063-09ef-41c8-91c6-96e3c3609bed",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:square_inc:google_gson:2.13.2:redhat00001:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
         },
         {
           "referenceCategory": "SECURITY",
@@ -879,9 +846,14 @@
           "referenceType": "cpe23Type"
         },
         {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:square_inc:google_gson:2.13.2:redhat00001:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.google.code.gson/gson@2.13.2",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "5971db30-f8ef-4f17-a90c-ce487d963258",
+          "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
           "referenceCategory": "SECURITY",
@@ -892,6 +864,16 @@
           "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:maven_package:com.google.code.gson\\:gson:2.13.2:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "58ff2063-09ef-41c8-91c6-96e3c3609bed",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "5268f229-3e37-4068-ad3a-18f0bfbf8b34",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -906,11 +888,6 @@
       "SPDXID": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---652d2944-a503-4eee-bdbf-40b247e41af9",
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:io.undertow\\:undertow-servlet:2.3.24:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
         {
           "referenceCategory": "OTHER",
           "referenceLocator": "652d2944-a503-4eee-bdbf-40b247e41af9",
@@ -930,6 +907,11 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "d075e9f9-ee31-439b-8116-31e81c873d0e",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:io.undertow\\:undertow-servlet:2.3.24:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
         }
       ],
       "filesAnalyzed": false,
@@ -945,6 +927,11 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5",
+          "referenceType": "purl"
+        },
+        {
           "referenceCategory": "OTHER",
           "referenceLocator": "df44d139-ec75-4032-b938-448ab4a5bded",
           "referenceType": "BlackDuck-ComponentOrigin"
@@ -953,11 +940,6 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "68cc071e-568f-49f7-aaa8-82d321152643",
           "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5",
-          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
@@ -978,9 +960,9 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "6cfa3541-df06-48b7-bb91-4ba7ddd20057",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.slf4j/slf4j-api@2.0.17",
+          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
@@ -988,14 +970,14 @@
           "referenceType": "BlackDuck-Component"
         },
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.slf4j/slf4j-api@2.0.17",
-          "referenceType": "purl"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "2b37da16-ab45-4fb6-b17e-5712b56c98a4",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "6cfa3541-df06-48b7-bb91-4ba7ddd20057",
+          "referenceType": "BlackDuck-ComponentVersion"
         }
       ],
       "filesAnalyzed": false,
@@ -1011,6 +993,11 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "9b61106e-aeec-4de8-835b-be842f0c62b6",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-csv@2.22.4",
           "referenceType": "purl"
@@ -1024,11 +1011,6 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "856d49b4-217c-43c6-9763-57b7cc461f0e",
           "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "9b61106e-aeec-4de8-835b-be842f0c62b6",
-          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -1045,23 +1027,23 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "8f69948e-27d1-4fb7-a7e6-95ef7676c3ec",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "ec828560-1ab8-44ee-8a53-5c532e59604c",
           "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-klib-commonizer-embeddable@2.4.20",
-          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
           "referenceLocator": "9ba49750-93b4-4b60-bd61-86abffcbb10f",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "8f69948e-27d1-4fb7-a7e6-95ef7676c3ec",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-klib-commonizer-embeddable@2.4.20",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false,
@@ -1077,19 +1059,14 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@2.4.20",
+          "referenceType": "purl"
+        },
+        {
           "referenceCategory": "OTHER",
           "referenceLocator": "8033c20d-12e5-4b77-ae71-55bf34abd4e7",
           "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "917649bb-90ee-49ff-9efb-5d20d549311c",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "ecbf67e0-977b-40dd-830d-42c44c595a57",
-          "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "SECURITY",
@@ -1102,9 +1079,14 @@
           "referenceType": "cpe23Type"
         },
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@2.4.20",
-          "referenceType": "purl"
+          "referenceCategory": "OTHER",
+          "referenceLocator": "917649bb-90ee-49ff-9efb-5d20d549311c",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "ecbf67e0-977b-40dd-830d-42c44c595a57",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -1121,11 +1103,6 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "f606457e-54ba-4612-b6dd-1a783fc427fd",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "91766753-8972-4f1b-80f3-1263cf48c98d",
           "referenceType": "BlackDuck-ComponentVersion"
         },
@@ -1138,6 +1115,11 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:github/marklogic/java-client-api@8.2.0",
           "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "f606457e-54ba-4612-b6dd-1a783fc427fd",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -1154,12 +1136,12 @@
       "externalRefs": [
         {
           "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:fastxml:jackson-databind:2.22.4:*:*:*:*:*:*:*",
+          "referenceLocator": "cpe:2.3:a:redhat_package:jackson-databind:2.22.4:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         },
         {
           "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:fasterxml:jackson-databind:2.22.4:*:*:*:*:*:*:*",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.fasterxml.jackson.core\\:jackson-databind:2.22.4:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         },
         {
@@ -1169,28 +1151,28 @@
         },
         {
           "referenceCategory": "OTHER",
+          "referenceLocator": "616ca24e-0271-473a-96fd-c85d756d8040",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:fastxml:jackson-databind:2.22.4:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:fasterxml:jackson-databind:2.22.4:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
           "referenceLocator": "ce7ad18a-6e02-4565-a51c-4fc2c5bc7c47",
           "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "616ca24e-0271-473a-96fd-c85d756d8040",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "9df85d29-58b6-4214-a54c-532b24fa1e72",
           "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:redhat_package:jackson-databind:2.22.4:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:com.fasterxml.jackson.core\\:jackson-databind:2.22.4:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
         }
       ],
       "filesAnalyzed": false,
@@ -1207,16 +1189,6 @@
       "externalRefs": [
         {
           "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:redhat:undertow:2.3.24:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:io.undertow\\:undertow-parent:2.3.24:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:undertow_project:undertow:2.3.24:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         },
@@ -1224,16 +1196,6 @@
           "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:redhat_package:undertow-core:2.3.24:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "ef4ca8a0-12c0-4a30-a315-1db55b382852",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "9e9f3df9-621d-4983-9756-7aaf6067aec6",
-          "referenceType": "BlackDuck-ComponentVersion"
         },
         {
           "referenceCategory": "SECURITY",
@@ -1246,9 +1208,29 @@
           "referenceType": "purl"
         },
         {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:redhat:undertow:2.3.24:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:io.undertow\\:undertow-parent:2.3.24:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "9e9f3df9-621d-4983-9756-7aaf6067aec6",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
           "referenceCategory": "OTHER",
           "referenceLocator": "c5c549d3-e8c1-41c6-a16c-976bfb449e37",
           "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "ef4ca8a0-12c0-4a30-a315-1db55b382852",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -1265,13 +1247,13 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "9e3f195f-5a55-43f0-806a-a421ae2570f1",
-          "referenceType": "BlackDuck-ComponentOrigin"
+          "referenceLocator": "b4bdf90b-19fb-4f35-9da0-b392c0200a3d",
+          "referenceType": "BlackDuck-ComponentVersion"
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "b4bdf90b-19fb-4f35-9da0-b392c0200a3d",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceLocator": "483dba3d-4072-441c-9667-a0eab1b2c553",
+          "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
@@ -1280,8 +1262,8 @@
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "483dba3d-4072-441c-9667-a0eab1b2c553",
-          "referenceType": "BlackDuck-Component"
+          "referenceLocator": "9e3f195f-5a55-43f0-806a-a421ae2570f1",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -1297,6 +1279,11 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "45ccfcf0-62a6-4fe7-af6f-64b1f2211b96",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-build-tools-compat@2.4.20",
           "referenceType": "purl"
@@ -1310,11 +1297,6 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "bd04192c-3480-4783-855c-f78038b952eb",
           "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "45ccfcf0-62a6-4fe7-af6f-64b1f2211b96",
-          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -1330,31 +1312,6 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:org.jdom\\:jdom2:2.0.6.1:redhat00002:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:jdom:jdom:2.0.6.1:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.jdom/jdom2@2.0.6.1",
-          "referenceType": "purl"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:org.jdom\\:jdom2:2.0.6.1:redhat00001:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:org.jdom\\:jdom2:2.0.6.1:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "e72f3ef3-d2fe-40b1-939a-f1c6e6a72757",
           "referenceType": "BlackDuck-Component"
@@ -1368,6 +1325,31 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "c5122a83-d3db-4034-80af-4a50f6fc28cb",
           "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.jdom\\:jdom2:2.0.6.1:redhat00002:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.jdom\\:jdom2:2.0.6.1:redhat00001:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.jdom\\:jdom2:2.0.6.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:jdom:jdom:2.0.6.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jdom/jdom2@2.0.6.1",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false,
@@ -1383,9 +1365,9 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "92a62dae-28ba-467b-a999-60e889d11a58",
-          "referenceType": "BlackDuck-Component"
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.squareup.okio/okio-jvm@3.18.1",
+          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
@@ -1393,18 +1375,8 @@
           "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "a1464fc0-beb8-4ca9-98eb-7de3f1728166",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
           "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:square:okio:3.18.1:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okio\\:okio:3.18.1:redhat00004:*:*:*:*:*:*",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okio\\:okio-jvm:3.18.1:redhat00004:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         },
         {
@@ -1413,9 +1385,19 @@
           "referenceType": "cpe23Type"
         },
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/com.squareup.okio/okio-jvm@3.18.1",
-          "referenceType": "purl"
+          "referenceCategory": "OTHER",
+          "referenceLocator": "a1464fc0-beb8-4ca9-98eb-7de3f1728166",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "92a62dae-28ba-467b-a999-60e889d11a58",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okio\\:okio:3.18.1:redhat00004:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
         },
         {
           "referenceCategory": "SECURITY",
@@ -1424,7 +1406,7 @@
         },
         {
           "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okio\\:okio-jvm:3.18.1:redhat00004:*:*:*:*:*:*",
+          "referenceLocator": "cpe:2.3:a:square:okio:3.18.1:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         }
       ],
@@ -1480,11 +1462,6 @@
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "be19c4c7-012e-46b0-a514-50043d1566db",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "04fc9968-9f07-439d-acd6-ae03edfde038",
           "referenceType": "BlackDuck-ComponentOrigin"
         },
@@ -1492,6 +1469,11 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "de9a861e-dd0c-4d0f-8bbd-0bed2d168643",
           "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "be19c4c7-012e-46b0-a514-50043d1566db",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -1506,6 +1488,26 @@
       "SPDXID": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---ede18455-f33e-4234-84de-f9335e83c51f",
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "a1464fc0-beb8-4ca9-98eb-7de3f1728166",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "92a62dae-28ba-467b-a999-60e889d11a58",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.squareup.okio/okio@3.18.1",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "ede18455-f33e-4234-84de-f9335e83c51f",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
         {
           "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:square:okio:3.18.1:*:*:*:*:*:*:*",
@@ -1530,26 +1532,6 @@
           "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okio\\:okio:3.18.1:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "a1464fc0-beb8-4ca9-98eb-7de3f1728166",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "92a62dae-28ba-467b-a999-60e889d11a58",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/com.squareup.okio/okio@3.18.1",
-          "referenceType": "purl"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "ede18455-f33e-4234-84de-f9335e83c51f",
-          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -1565,16 +1547,6 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.slf4j/slf4j-api@2.0.9",
-          "referenceType": "purl"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "f4f62409-b24b-479a-9fa1-839c19ddaf2f",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "3c3946bb-840d-4af7-8ec3-074bbb90aa4a",
           "referenceType": "BlackDuck-ComponentVersion"
@@ -1583,6 +1555,16 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "ca782761-ef54-4eb6-b7f0-b9fbb15a0698",
           "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.slf4j/slf4j-api@2.0.9",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "f4f62409-b24b-479a-9fa1-839c19ddaf2f",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -1604,6 +1586,11 @@
         },
         {
           "referenceCategory": "OTHER",
+          "referenceLocator": "5abcd1b5-c09f-45ab-8c9e-105445aaa906",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "OTHER",
           "referenceLocator": "ca7b1241-746e-487c-94e6-f5b6533c2483",
           "referenceType": "BlackDuck-ComponentOrigin"
         },
@@ -1611,11 +1598,6 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "4c147164-4c25-4028-a4d5-acfa3248c75f",
           "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "5abcd1b5-c09f-45ab-8c9e-105445aaa906",
-          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -1641,16 +1623,6 @@
           "referenceType": "cpe23Type"
         },
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml@2.22.4",
-          "referenceType": "purl"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "eadab71b-49ba-4d79-972f-51b11af9a0dc",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "898aebf7-b298-4bce-a2d9-a5d97e695854",
           "referenceType": "BlackDuck-ComponentVersion"
@@ -1659,6 +1631,16 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "85e122cd-1414-4d14-9491-70cfca490917",
           "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml@2.22.4",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "eadab71b-49ba-4d79-972f-51b11af9a0dc",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -1674,11 +1656,6 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-build-tools-cri-impl@2.4.20",
-          "referenceType": "purl"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "7a9621bd-790f-40f7-8be4-1b5858f0abc4",
           "referenceType": "BlackDuck-ComponentOrigin"
@@ -1692,6 +1669,11 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "78f2f267-38e4-4acb-86f3-2f21c8cd2606",
           "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-build-tools-cri-impl@2.4.20",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false,
@@ -1707,16 +1689,6 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "af176b40-31d7-43d6-a6bc-0769f5d2b2db",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "19db58a5-f306-462f-9260-abbdc0ed9a27",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-compiler-runner@2.4.20",
           "referenceType": "purl"
@@ -1725,6 +1697,16 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "d80e01cf-e33e-4576-8688-5abf2fb34c49",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "af176b40-31d7-43d6-a6bc-0769f5d2b2db",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "19db58a5-f306-462f-9260-abbdc0ed9a27",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -1741,13 +1723,8 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "45ae004e-d31c-4435-89af-f180013c496e",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "d7aed97f-b488-4635-9af6-00e6dbba10f1",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceLocator": "46aff5b4-8265-4d66-9646-165198da3fa3",
+          "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
@@ -1756,8 +1733,13 @@
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "46aff5b4-8265-4d66-9646-165198da3fa3",
-          "referenceType": "BlackDuck-Component"
+          "referenceLocator": "45ae004e-d31c-4435-89af-f180013c496e",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "d7aed97f-b488-4635-9af6-00e6dbba10f1",
+          "referenceType": "BlackDuck-ComponentVersion"
         }
       ],
       "filesAnalyzed": false,
@@ -1774,23 +1756,23 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "70a3092e-5dfe-476d-a52b-9a504a268b39",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "dc375a2e-7b7c-4128-b69a-cf1ceb5e168b",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "d829792c-1d6d-4eee-9714-128561aa2456",
           "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "70a3092e-5dfe-476d-a52b-9a504a268b39",
+          "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-compiler-embeddable@2.4.20",
           "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "dc375a2e-7b7c-4128-b69a-cf1ceb5e168b",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -1806,6 +1788,11 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-build-tools-api@2.4.20",
+          "referenceType": "purl"
+        },
+        {
           "referenceCategory": "OTHER",
           "referenceLocator": "2a698716-7f09-41b0-b2f8-5e8fa6363399",
           "referenceType": "BlackDuck-Component"
@@ -1819,11 +1806,6 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "f3ebf489-7872-49ee-b132-3ddcba29c8b9",
           "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-build-tools-api@2.4.20",
-          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false,
@@ -1839,24 +1821,24 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/com.google.errorprone/error_prone_annotations@2.41.0",
-          "referenceType": "purl"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "40efa0ac-10f0-46c5-a8a8-6f627b3fd59c",
           "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "4cd890d7-c40a-48e5-bb31-bd47775f7f85",
-          "referenceType": "BlackDuck-ComponentOrigin"
+          "referenceLocator": "e33a7026-c61d-4d05-83d3-148a4a184639",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.google.errorprone/error_prone_annotations@2.41.0",
+          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "e33a7026-c61d-4d05-83d3-148a4a184639",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceLocator": "4cd890d7-c40a-48e5-bb31-bd47775f7f85",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -1873,13 +1855,13 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "623cf77d-fc1e-49b0-869f-d51abb47ab1e",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceLocator": "cea38e55-fe8a-4d9c-9471-ab38e50f5b61",
+          "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "cea38e55-fe8a-4d9c-9471-ab38e50f5b61",
-          "referenceType": "BlackDuck-Component"
+          "referenceLocator": "623cf77d-fc1e-49b0-869f-d51abb47ab1e",
+          "referenceType": "BlackDuck-ComponentVersion"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
@@ -1905,24 +1887,24 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.wildfly.client/wildfly-client-config@1.0.1.Final",
-          "referenceType": "purl"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "ebe9a546-09b9-412d-9969-df2bed0454d4",
           "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "26a9b803-9f8c-48ae-afb6-c03c8e063154",
-          "referenceType": "BlackDuck-Component"
+          "referenceLocator": "a8dec5fe-6759-419e-be86-62c7415534af",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.wildfly.client/wildfly-client-config@1.0.1.Final",
+          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "a8dec5fe-6759-419e-be86-62c7415534af",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceLocator": "26a9b803-9f8c-48ae-afb6-c03c8e063154",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -1939,8 +1921,13 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "0f16a1e4-f3c0-454a-b8ef-7f13db52c0e3",
-          "referenceType": "BlackDuck-Component"
+          "referenceLocator": "21a9b396-8533-46ea-a2e4-1406301f6bed",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "3758fb94-8bf8-460e-b41c-791620852a01",
+          "referenceType": "BlackDuck-ComponentVersion"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
@@ -1949,13 +1936,8 @@
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "21a9b396-8533-46ea-a2e4-1406301f6bed",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "3758fb94-8bf8-460e-b41c-791620852a01",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceLocator": "0f16a1e4-f3c0-454a-b8ef-7f13db52c0e3",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -2005,13 +1987,13 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "26f0bd3a-5947-42dc-a8b4-e32120ad0118",
-          "referenceType": "BlackDuck-ComponentOrigin"
+          "referenceLocator": "09422da7-298a-4c8b-925d-cad2311bee49",
+          "referenceType": "BlackDuck-ComponentVersion"
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "09422da7-298a-4c8b-925d-cad2311bee49",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceLocator": "fcc6905e-b4c4-4e41-ae1e-0ed870ba706b",
+          "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
@@ -2020,8 +2002,8 @@
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "fcc6905e-b4c4-4e41-ae1e-0ed870ba706b",
-          "referenceType": "BlackDuck-Component"
+          "referenceLocator": "26f0bd3a-5947-42dc-a8b4-e32120ad0118",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -2037,16 +2019,6 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-daemon-client@2.4.0",
-          "referenceType": "purl"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "82f5ecb3-e6b0-4734-a27a-c786ad5dd939",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "d179f8c4-19e7-4396-abaf-a0224b7b672e",
           "referenceType": "BlackDuck-Component"
@@ -2055,6 +2027,16 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "a397c6e7-9b25-42a6-94a3-97594cb2cff5",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "82f5ecb3-e6b0-4734-a27a-c786ad5dd939",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-daemon-client@2.4.0",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false,
@@ -2071,13 +2053,13 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "4ad24e01-6684-4f0b-99e0-9c8db6ad5d0f",
-          "referenceType": "BlackDuck-ComponentOrigin"
+          "referenceLocator": "2c0bd8c8-5b09-4ee4-ab4d-79209ba7908d",
+          "referenceType": "BlackDuck-ComponentVersion"
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "2c0bd8c8-5b09-4ee4-ab4d-79209ba7908d",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceLocator": "8c25e8e1-9a37-4a37-8d5a-25634be06d54",
+          "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
@@ -2086,8 +2068,8 @@
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "8c25e8e1-9a37-4a37-8d5a-25634be06d54",
-          "referenceType": "BlackDuck-Component"
+          "referenceLocator": "4ad24e01-6684-4f0b-99e0-9c8db6ad5d0f",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -2103,6 +2085,11 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/io.smallrye.common/smallrye-common-os@2.4.0",
+          "referenceType": "purl"
+        },
+        {
           "referenceCategory": "OTHER",
           "referenceLocator": "162150c9-93d6-4fdb-afe5-b56d97bd2838",
           "referenceType": "BlackDuck-ComponentOrigin"
@@ -2111,11 +2098,6 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "3adb1ccd-6e67-4985-a2c8-b5a027a7f22e",
           "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/io.smallrye.common/smallrye-common-os@2.4.0",
-          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
@@ -2170,23 +2152,23 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "ebb68d6c-39d1-4754-b389-6edd969ec70d",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "a1b47e9c-5f9f-4aa2-88b9-0308661a6693",
           "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/io.smallrye.common/smallrye-common-ref@2.4.0",
-          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
           "referenceLocator": "f54ad3e9-0143-4ad1-b529-093c674c4150",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "ebb68d6c-39d1-4754-b389-6edd969ec70d",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/io.smallrye.common/smallrye-common-ref@2.4.0",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false,
@@ -2202,6 +2184,11 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.yaml/snakeyaml@2.5",
+          "referenceType": "purl"
+        },
+        {
           "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:snakeyaml_project:snakeyaml:2.5:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
@@ -2213,23 +2200,18 @@
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "e234cfc4-0988-454f-9686-e4e4f332699f",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "7d5b8a95-2ae3-4f89-9b3b-d47c44f9d187",
           "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.yaml/snakeyaml@2.5",
-          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
           "referenceLocator": "f9daf696-0b3b-40a8-b825-39d514897b01",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "e234cfc4-0988-454f-9686-e4e4f332699f",
+          "referenceType": "BlackDuck-ComponentVersion"
         }
       ],
       "filesAnalyzed": false,
@@ -2245,11 +2227,6 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "22950adc-2441-4363-8255-c660e82eff79",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/org.jetbrains/annotations@13.0",
           "referenceType": "purl"
@@ -2263,6 +2240,11 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "1a801cdc-2824-4610-a435-892093bc79a9",
           "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "22950adc-2441-4363-8255-c660e82eff79",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -2277,31 +2259,6 @@
       "SPDXID": "SPDXRef-package-9df85d29-58b6-4214-a54c-532b24fa1e72---20401e69-7f9f-430d-a1da-6c4b4948699d",
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
-        {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.22.4",
-          "referenceType": "purl"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "cdd46664-800e-4d82-83eb-0e54358da5bd",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "20401e69-7f9f-430d-a1da-6c4b4948699d",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:redhat_package:jackson-core:2.22.4:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "4c08d575-40e5-4778-acd6-b76230f3a895",
-          "referenceType": "BlackDuck-Component"
-        },
         {
           "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:fasterxml:jackson_core:2.22.4:redhat00001:*:*:*:*:*:*",
@@ -2321,6 +2278,31 @@
           "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:maven_package:com.fasterxml.jackson.core\\:jackson-core:2.22.4:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "20401e69-7f9f-430d-a1da-6c4b4948699d",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.22.4",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "cdd46664-800e-4d82-83eb-0e54358da5bd",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:redhat_package:jackson-core:2.22.4:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "4c08d575-40e5-4778-acd6-b76230f3a895",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -2337,6 +2319,11 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
+          "referenceLocator": "d925b114-0c84-4e85-b7a3-d9fa6fc7e847",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "OTHER",
           "referenceLocator": "57de1d5c-bef3-4cbd-b6bd-11e8dada4b34",
           "referenceType": "BlackDuck-ComponentOrigin"
         },
@@ -2349,11 +2336,6 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/com.fasterxml.jackson/jackson-bom@2.22.4",
           "referenceType": "purl"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "d925b114-0c84-4e85-b7a3-d9fa6fc7e847",
-          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -2370,11 +2352,6 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "d5b90213-52f8-4429-b3c7-ed582af929d2",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "30b76971-ffd3-40e2-b17e-c5b9cfaa1305",
           "referenceType": "BlackDuck-ComponentOrigin"
         },
@@ -2387,6 +2364,11 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.22",
           "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "d5b90213-52f8-4429-b3c7-ed582af929d2",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -2403,6 +2385,11 @@
       "externalRefs": [
         {
           "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.jboss.xnio\\:xnio-api:3.8.16:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:maven_package:org.jboss.xnio\\:xnio-all:3.8.16:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         },
@@ -2412,14 +2399,9 @@
           "referenceType": "purl"
         },
         {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:org.jboss.xnio\\:xnio-nio:3.8.16:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:org.jboss.xnio\\:xnio-api:3.8.16:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
+          "referenceCategory": "OTHER",
+          "referenceLocator": "f690accd-82a8-497f-af60-df6b66c751e7",
+          "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "OTHER",
@@ -2432,18 +2414,18 @@
           "referenceType": "BlackDuck-ComponentVersion"
         },
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "f690accd-82a8-497f-af60-df6b66c751e7",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
           "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:redhat_package:xnio-nio:3.8.16:*:*:*:*:*:*:*",
+          "referenceLocator": "cpe:2.3:a:redhat:xnio:3.8.16:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         },
         {
           "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:redhat:xnio:3.8.16:*:*:*:*:*:*:*",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.jboss.xnio\\:xnio-nio:3.8.16:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:redhat_package:xnio-nio:3.8.16:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         }
       ],
@@ -2465,11 +2447,6 @@
           "referenceType": "BlackDuck-ComponentVersion"
         },
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "ac1caae3-c931-479b-9023-5c8eb5e576fd",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/org.jboss.logging/jboss-logging@3.6.1.Final",
           "referenceType": "purl"
@@ -2478,6 +2455,11 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "bc5b805c-8629-4371-9be7-8c85b1c3182a",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "ac1caae3-c931-479b-9023-5c8eb5e576fd",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -2494,18 +2476,13 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "c206c1a6-c6c0-4fb1-bcf8-4d0cfae684d0",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "5bf210c0-ab23-4f7e-b15b-e5c40c2c6c48",
           "referenceType": "BlackDuck-ComponentVersion"
         },
         {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:org.jboss.xnio\\:xnio-all:3.8.16:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
+          "referenceCategory": "OTHER",
+          "referenceLocator": "f690accd-82a8-497f-af60-df6b66c751e7",
+          "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
@@ -2514,12 +2491,12 @@
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "f690accd-82a8-497f-af60-df6b66c751e7",
-          "referenceType": "BlackDuck-Component"
+          "referenceLocator": "c206c1a6-c6c0-4fb1-bcf8-4d0cfae684d0",
+          "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
           "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:org.jboss.xnio\\:xnio-nio:3.8.16:*:*:*:*:*:*:*",
+          "referenceLocator": "cpe:2.3:a:redhat_package:xnio-nio:3.8.16:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         },
         {
@@ -2529,12 +2506,17 @@
         },
         {
           "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:redhat_package:xnio-nio:3.8.16:*:*:*:*:*:*:*",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.jboss.xnio\\:xnio-all:3.8.16:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         },
         {
           "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:redhat:xnio:3.8.16:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.jboss.xnio\\:xnio-nio:3.8.16:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         }
       ],
@@ -2561,14 +2543,14 @@
           "referenceType": "BlackDuck-Component"
         },
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "5b35796d-4fb0-4625-99e7-f4cd703d8e2e",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/org.jboss.threads/jboss-threads@3.7.0.Final",
           "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "5b35796d-4fb0-4625-99e7-f4cd703d8e2e",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -2618,13 +2600,13 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "3890e095-af26-4533-a7d5-408b3ada7bb9",
-          "referenceType": "BlackDuck-ComponentOrigin"
+          "referenceLocator": "ebff549c-9b67-45bc-955e-3dda473a609a",
+          "referenceType": "BlackDuck-ComponentVersion"
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "ebff549c-9b67-45bc-955e-3dda473a609a",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceLocator": "a73a0472-e497-4877-b847-ad42d42d5ba3",
+          "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
@@ -2633,8 +2615,8 @@
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "a73a0472-e497-4877-b847-ad42d42d5ba3",
-          "referenceType": "BlackDuck-Component"
+          "referenceLocator": "3890e095-af26-4533-a7d5-408b3ada7bb9",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -2651,18 +2633,8 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "2e462485-dbac-4933-81c3-453fcedaa3bc",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "f2c3b205-3e60-4d6c-a8ac-7d044b30f7c6",
           "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "3949a0bd-bf07-454b-b11d-7542be2a5334",
-          "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
           "referenceCategory": "SECURITY",
@@ -2671,7 +2643,7 @@
         },
         {
           "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:apache:commons_text:1.13.1:*:*:*:*:*:*:*",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.apache.commons\\:commons-text:1.13.1:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         },
         {
@@ -2680,14 +2652,24 @@
           "referenceType": "purl"
         },
         {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:org.apache.commons\\:commons-text:1.13.1:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
+          "referenceCategory": "OTHER",
+          "referenceLocator": "3949a0bd-bf07-454b-b11d-7542be2a5334",
+          "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
           "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:apache:commons_text:1.13.1:redhat00001:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:apache:commons_text:1.13.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "2e462485-dbac-4933-81c3-453fcedaa3bc",
+          "referenceType": "BlackDuck-ComponentVersion"
         }
       ],
       "filesAnalyzed": false,
@@ -2702,21 +2684,6 @@
       "SPDXID": "SPDXRef-package-b4bdf90b-19fb-4f35-9da0-b392c0200a3d---72334dfc-4788-43ca-902e-83e6dd30673f",
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:org.apache.commons\\:commons-collections4:4.5.0:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:apache:commons_collections:4.5.0:redhat00001:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:org.apache.commons\\:commons-collections4:4.5.0:redhat00001:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
         {
           "referenceCategory": "OTHER",
           "referenceLocator": "ab51ffcd-6d27-4701-b25c-afa9e91d74c6",
@@ -2741,6 +2708,21 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "87ac8642-f639-46fe-ab2b-66e89cca0130",
           "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:apache:commons_collections:4.5.0:redhat00001:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.apache.commons\\:commons-collections4:4.5.0:redhat00001:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.apache.commons\\:commons-collections4:4.5.0:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
         }
       ],
       "filesAnalyzed": false,
@@ -2756,9 +2738,9 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:qos:logback:1.5.37:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
+          "referenceCategory": "OTHER",
+          "referenceLocator": "bc4083f9-04c2-4f2a-8326-3cbc90619e99",
+          "referenceType": "BlackDuck-ComponentVersion"
         },
         {
           "referenceCategory": "OTHER",
@@ -2766,13 +2748,18 @@
           "referenceType": "BlackDuck-Component"
         },
         {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:ch.qos.logback\\:logback-classic:1.5.37:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/ch.qos.logback/logback-core@1.5.37",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "3a8c1c1d-56a3-4d39-a4e1-85cbd8ef382f",
+          "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
           "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:logback:logback:1.5.37:*:*:*:*:*:*:*",
+          "referenceLocator": "cpe:2.3:a:qos:logback:1.5.37:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         },
         {
@@ -2786,19 +2773,14 @@
           "referenceType": "cpe23Type"
         },
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "bc4083f9-04c2-4f2a-8326-3cbc90619e99",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:ch.qos.logback\\:logback-classic:1.5.37:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
         },
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/ch.qos.logback/logback-core@1.5.37",
-          "referenceType": "purl"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "3a8c1c1d-56a3-4d39-a4e1-85cbd8ef382f",
-          "referenceType": "BlackDuck-ComponentOrigin"
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:logback:logback:1.5.37:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
         }
       ],
       "filesAnalyzed": false,
@@ -2813,31 +2795,6 @@
       "SPDXID": "SPDXRef-package-bc4083f9-04c2-4f2a-8326-3cbc90619e99---5eefb835-14af-4065-9117-d948c522b009",
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "6ca9663c-41d4-44c0-8d1e-b1b12745bdc5",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "bc4083f9-04c2-4f2a-8326-3cbc90619e99",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:qos.ch:logback:1.5.37:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:maven_package:ch.qos.logback\\:logback-core:1.5.37:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
-        {
-          "referenceCategory": "SECURITY",
-          "referenceLocator": "cpe:2.3:a:qos:logback:1.5.37:*:*:*:*:*:*:*",
-          "referenceType": "cpe23Type"
-        },
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/ch.qos.logback/logback-classic@1.5.37",
@@ -2856,6 +2813,31 @@
         {
           "referenceCategory": "SECURITY",
           "referenceLocator": "cpe:2.3:a:logback:logback:1.5.37:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "bc4083f9-04c2-4f2a-8326-3cbc90619e99",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "6ca9663c-41d4-44c0-8d1e-b1b12745bdc5",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:ch.qos.logback\\:logback-core:1.5.37:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:qos:logback:1.5.37:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:qos.ch:logback:1.5.37:*:*:*:*:*:*:*",
           "referenceType": "cpe23Type"
         }
       ],
@@ -2878,11 +2860,6 @@
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "146060d4-e992-4bbe-a8a1-836e393873a5",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "1a416cc0-bacd-4746-bdac-be041ddd1be4",
           "referenceType": "BlackDuck-ComponentOrigin"
         },
@@ -2890,6 +2867,11 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "69ff6551-5975-479b-b380-3f645ecff106",
           "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "146060d4-e992-4bbe-a8a1-836e393873a5",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -2905,16 +2887,6 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.wildfly.common/wildfly-common@2.0.0",
-          "referenceType": "purl"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "f7d32fb6-c23f-4039-9438-8f7d354c2864",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "7c53c4b2-f37c-43f1-a863-5a785d0b2af2",
           "referenceType": "BlackDuck-ComponentVersion"
@@ -2923,6 +2895,16 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "cea38e55-fe8a-4d9c-9471-ab38e50f5b61",
           "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.wildfly.common/wildfly-common@2.0.0",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "f7d32fb6-c23f-4039-9438-8f7d354c2864",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -2938,9 +2920,9 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/io.smallrye.common/smallrye-common-cpu@2.6.0",
-          "referenceType": "purl"
+          "referenceCategory": "OTHER",
+          "referenceLocator": "58341fe1-32f0-483e-98bc-9047a5741179",
+          "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "OTHER",
@@ -2953,9 +2935,9 @@
           "referenceType": "BlackDuck-ComponentVersion"
         },
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "58341fe1-32f0-483e-98bc-9047a5741179",
-          "referenceType": "BlackDuck-Component"
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/io.smallrye.common/smallrye-common-cpu@2.6.0",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false,
@@ -2981,14 +2963,14 @@
           "referenceType": "BlackDuck-Component"
         },
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "22b09db6-f2cc-4779-bbb1-5c243eb1c6bd",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/io.smallrye.common/smallrye-common-function@2.6.0",
           "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "22b09db6-f2cc-4779-bbb1-5c243eb1c6bd",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -3005,11 +2987,6 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "869d32ef-ab7d-4f1b-9da1-075423ebfc9d",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "54bd1b3c-968d-4699-ac5e-90e180722721",
           "referenceType": "BlackDuck-ComponentOrigin"
         },
@@ -3022,6 +2999,11 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/io.smallrye.common/smallrye-common-constraint@2.6.0",
           "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "869d32ef-ab7d-4f1b-9da1-075423ebfc9d",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -3070,9 +3052,9 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "bbe44ca0-89f6-498a-b307-20a6061a3724",
-          "referenceType": "BlackDuck-Component"
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-reflect@1.6.10",
+          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
@@ -3085,9 +3067,9 @@
           "referenceType": "BlackDuck-ComponentVersion"
         },
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-reflect@1.6.10",
-          "referenceType": "purl"
+          "referenceCategory": "OTHER",
+          "referenceLocator": "bbe44ca0-89f6-498a-b307-20a6061a3724",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -3104,13 +3086,13 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "e9385ee8-06cf-4d93-91db-b1a7ccc94d5f",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceLocator": "707cbc0b-d1ab-4209-9578-3e03261dd6ba",
+          "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "187e565c-c555-4f31-a6ad-376bfc1ab0cd",
-          "referenceType": "BlackDuck-Component"
+          "referenceLocator": "e9385ee8-06cf-4d93-91db-b1a7ccc94d5f",
+          "referenceType": "BlackDuck-ComponentVersion"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
@@ -3119,8 +3101,8 @@
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "707cbc0b-d1ab-4209-9578-3e03261dd6ba",
-          "referenceType": "BlackDuck-ComponentOrigin"
+          "referenceLocator": "187e565c-c555-4f31-a6ad-376bfc1ab0cd",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -3136,16 +3118,6 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "3da5b55a-c621-4d06-bcc9-be0544a279b1",
-          "referenceType": "BlackDuck-ComponentVersion"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "4bb48f1c-bc9a-4a0b-bb03-e3dfa664d9d4",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-scripting-common@2.4.20",
           "referenceType": "purl"
@@ -3154,6 +3126,16 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "93811848-9645-4e08-8e58-1bc9eaa08556",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "3da5b55a-c621-4d06-bcc9-be0544a279b1",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "4bb48f1c-bc9a-4a0b-bb03-e3dfa664d9d4",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -3169,24 +3151,24 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-scripting-jvm@2.4.20",
-          "referenceType": "purl"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "45032cb3-1784-40e2-8e68-ec975709895b",
           "referenceType": "BlackDuck-ComponentOrigin"
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "7ab8a080-ab1c-4282-85e0-36e5d5450784",
-          "referenceType": "BlackDuck-Component"
+          "referenceLocator": "d4851a60-1b3d-4754-ae46-def0206fa056",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-scripting-jvm@2.4.20",
+          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "d4851a60-1b3d-4754-ae46-def0206fa056",
-          "referenceType": "BlackDuck-ComponentVersion"
+          "referenceLocator": "7ab8a080-ab1c-4282-85e0-36e5d5450784",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -3203,11 +3185,6 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "0d49bf88-4b9e-4c4c-afad-0eec673fec45",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "b0519805-6deb-4cf1-b6ab-45613e064e93",
           "referenceType": "BlackDuck-ComponentOrigin"
         },
@@ -3220,6 +3197,11 @@
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-scripting-compiler-impl-embeddable@2.4.20",
           "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "0d49bf88-4b9e-4c4c-afad-0eec673fec45",
+          "referenceType": "BlackDuck-Component"
         }
       ],
       "filesAnalyzed": false,
@@ -3236,23 +3218,23 @@
       "externalRefs": [
         {
           "referenceCategory": "OTHER",
-          "referenceLocator": "58e110b7-bd09-4adb-9049-e70a0b1e0e0b",
-          "referenceType": "BlackDuck-Component"
-        },
-        {
-          "referenceCategory": "OTHER",
-          "referenceLocator": "f56f0fd0-d8be-4a39-9a67-08c55c64398b",
-          "referenceType": "BlackDuck-ComponentOrigin"
-        },
-        {
-          "referenceCategory": "OTHER",
           "referenceLocator": "24ae383b-cd37-489b-b82d-0c6598178de7",
           "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "58e110b7-bd09-4adb-9049-e70a0b1e0e0b",
+          "referenceType": "BlackDuck-Component"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-daemon-embeddable@2.4.0",
           "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "f56f0fd0-d8be-4a39-9a67-08c55c64398b",
+          "referenceType": "BlackDuck-ComponentOrigin"
         }
       ],
       "filesAnalyzed": false,
@@ -3268,11 +3250,6 @@
       "downloadLocation": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-script-runtime@2.4.0",
-          "referenceType": "purl"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "372911de-f436-4d5d-a0e9-a70c62a6b729",
           "referenceType": "BlackDuck-ComponentOrigin"
@@ -3281,6 +3258,11 @@
           "referenceCategory": "OTHER",
           "referenceLocator": "f22fff30-7db9-4fa1-9eb2-9bb52a62b758",
           "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-script-runtime@2.4.0",
+          "referenceType": "purl"
         },
         {
           "referenceCategory": "OTHER",
@@ -3295,6 +3277,1335 @@
       "originator": "Organization: org.jetbrains.kotlin",
       "supplier": "Organization: org.jetbrains.kotlin",
       "versionInfo": "2.4.0"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+          "referenceType": "BlackDuck-Version"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "Java Client API",
+      "originator": "Organization: Java Client API",
+      "supplier": "Organization: Java Client API",
+      "versionInfo": "8.2.1"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---150cb41e-ab27-4243-aa0f-af539733f0f9",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "a55eb8af-ba71-4b4b-b282-e07d8a3a818f",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "e41b2d3f-1a77-4c05-a8c4-30e855302626",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "150cb41e-ab27-4243-aa0f-af539733f0f9",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.6",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "LicenseRef-f6eccc87-62ff-4ffd-9fa7-763d1a436125",
+      "licenseDeclared": "LicenseRef-f6eccc87-62ff-4ffd-9fa7-763d1a436125",
+      "name": "JAXB Runtime",
+      "originator": "Organization: org.glassfish.jaxb",
+      "supplier": "Organization: org.glassfish.jaxb",
+      "versionInfo": "4.0.6"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---18706073-5f3f-4595-9602-34eb77ca39ba",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:eclipse:jakarta_mail:2.0.2:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.sun.mail/jakarta.mail@2.0.2",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.sun.mail\\:jakarta.mail:2.0.2:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "13874193-3405-46d0-aae8-9ca487bc4f24",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "2b68daf1-25a3-4d25-8d8c-8277e6c87d6f",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "18706073-5f3f-4595-9602-34eb77ca39ba",
+          "referenceType": "BlackDuck-ComponentVersion"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "EPL-2.0",
+      "licenseDeclared": "(EPL-2.0)",
+      "name": "Jakarta Mail",
+      "originator": "Organization: com.sun.mail",
+      "supplier": "Organization: com.sun.mail",
+      "versionInfo": "2.0.2"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---1c15acec-9fc7-498d-94f1-d58aaa3da60e",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:net.sourceforge.htmlcleaner\\:htmlcleaner:2.29:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:htmlcleaner_project:htmlcleaner:2.29:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "1c15acec-9fc7-498d-94f1-d58aaa3da60e",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "dc0f01c3-7f73-4092-afc1-b2d0c25be436",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/net.sourceforge.htmlcleaner/htmlcleaner@2.29",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "32b7770e-ab65-4739-8eaf-db435944dad1",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "name": "HtmlCleaner",
+      "originator": "Organization: net.sourceforge.htmlcleaner",
+      "supplier": "Organization: net.sourceforge.htmlcleaner",
+      "versionInfo": "2.29"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---24779de0-85af-4cd3-bf1c-dfb1a20640f7",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "8975ab35-cc36-4808-9b28-aad0978516f5",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "24779de0-85af-4cd3-bf1c-dfb1a20640f7",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-build-tools-impl@2.4.0",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "c14fb968-27d9-4098-97e4-1f63348f0dd3",
+          "referenceType": "BlackDuck-Component"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "Kotlin Build Tools Impl",
+      "originator": "Organization: org.jetbrains.kotlin",
+      "supplier": "Organization: org.jetbrains.kotlin",
+      "versionInfo": "2.4.0"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---25cd9b3d-777d-4677-9a73-006af5a02644",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:redhat_package:commons-lang3:3.20.0:redhat00001:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.apache.commons\\:commons-lang3:3.20.0:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.apache.commons/commons-lang3@3.20.0",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:redhat_package:commons-lang3:3.20.0:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.apache.commons\\:commons-lang3:3.20.0:redhat00001:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "9c0920e4-104a-448e-8192-866544b75890",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "11fb2d3b-82f2-4e8e-909d-f917f6392384",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "25cd9b3d-777d-4677-9a73-006af5a02644",
+          "referenceType": "BlackDuck-ComponentVersion"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "Apache Commons Lang",
+      "originator": "Organization: org.apache.commons",
+      "supplier": "Organization: org.apache.commons",
+      "versionInfo": "3.20.0"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---281d1adf-bd3c-44c5-8d11-5eddda3fe5a5",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/io.github.rburgst/okhttp-digest@3.1.1",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "ba434487-abf9-4aac-86a3-10d0405caa05",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "281d1adf-bd3c-44c5-8d11-5eddda3fe5a5",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "006137d4-fcc9-47e9-9cae-f0f7e01d6794",
+          "referenceType": "BlackDuck-Component"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "okhttp-digest",
+      "originator": "Organization: io.github.rburgst",
+      "supplier": "Organization: io.github.rburgst",
+      "versionInfo": "3.1.1"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---2d3096bd-5e9d-48b9-9260-358f3555e5e1",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "2d3096bd-5e9d-48b9-9260-358f3555e5e1",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/net.openhft/zero-allocation-hashing@2026.0",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "d8f4449c-8d59-4733-a19c-6efc93e4459f",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "9a291802-9eb8-43d3-9bf1-5920c0f58d9a",
+          "referenceType": "BlackDuck-Component"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "Zero-allocation Hashing",
+      "originator": "Organization: net.openhft",
+      "supplier": "Organization: net.openhft",
+      "versionInfo": "2026.0"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---33dce523-d895-4b7c-8dcf-cb5485a6dd29",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "e9a2fefb-3409-497b-a3c3-1527941d9780",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "33dce523-d895-4b7c-8dcf-cb5485a6dd29",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.fasterxml.jackson.module/jackson-module-kotlin@2.22.4",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "fd53a755-2db4-47f3-9e5f-68ea97161151",
+          "referenceType": "BlackDuck-Component"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "jackson-module-kotlin",
+      "originator": "Organization: com.fasterxml.jackson.module",
+      "supplier": "Organization: com.fasterxml.jackson.module",
+      "versionInfo": "2.22.4"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "ce4d6dc8-673b-4579-9800-b0b4b1619a47",
+          "referenceType": "BlackDuck-Component"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "Java Client API",
+      "originator": "Organization: Java Client API",
+      "supplier": "Organization: Progress Software",
+      "versionInfo": "develop"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3a8c1c1d-56a3-4d39-a4e1-85cbd8ef382f",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:ch.qos.logback\\:logback-classic:1.5.37:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:logback:logback:1.5.37:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:ch.qos.logback\\:logback-core:1.5.37:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "bc4083f9-04c2-4f2a-8326-3cbc90619e99",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "6ca9663c-41d4-44c0-8d1e-b1b12745bdc5",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/ch.qos.logback/logback-core@1.5.37",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "3a8c1c1d-56a3-4d39-a4e1-85cbd8ef382f",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:qos:logback:1.5.37:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:qos.ch:logback:1.5.37:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "EPL-2.0",
+      "licenseDeclared": "(EPL-2.0)",
+      "name": "Logback",
+      "originator": "Organization: maven",
+      "supplier": "Organization: maven",
+      "versionInfo": "1.5.37"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---41086f06-25e0-4dbd-a187-ad6ded9cf242",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "91ec6d48-86ab-4f5c-9758-6fbd9cdd9979",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "41086f06-25e0-4dbd-a187-ad6ded9cf242",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.networknt/json-schema-validator@1.0.88",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "cdfcb164-7e00-48f4-961d-5390dcba973d",
+          "referenceType": "BlackDuck-Component"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "JsonSchemaValidator",
+      "originator": "Organization: com.networknt",
+      "supplier": "Organization: com.networknt",
+      "versionInfo": "1.0.88"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---449f14f9-8bbd-45f8-a299-2cd1edd2212e",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.dom4j/dom4j@2.2.0",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "d8bb4a43-c474-4e87-80f8-10ba5cc525f4",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.dom4j\\:dom4j:2.2.0:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "449f14f9-8bbd-45f8-a299-2cd1edd2212e",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "50bca935-34bc-4929-b6f0-036189498786",
+          "referenceType": "BlackDuck-Component"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "name": "dom4j: flexible XML framework for Java",
+      "originator": "Organization: org.dom4j",
+      "supplier": "Organization: org.dom4j",
+      "versionInfo": "2.2.0"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---4e6e1fe3-ebbf-4131-b84c-16b686423db4",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:square:okhttp:5.5.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okhttp3\\:okhttp:5.5.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:squareup:okhttp3:5.5.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "6037010c-072c-4b5f-9775-c113d1ae2f12",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "4e6e1fe3-ebbf-4131-b84c-16b686423db4",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.squareup.okhttp3/okhttp@5.5.1",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "2b921d88-c1ab-4304-bf45-7110c1ca49f7",
+          "referenceType": "BlackDuck-Component"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "OkHttp",
+      "originator": "Organization: com.squareup.okhttp3",
+      "supplier": "Organization: com.squareup.okhttp3",
+      "versionInfo": "5.5.1"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---554915f5-cae8-4440-9bc7-a2ad720d912e",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "933452ea-ac61-482b-9608-918af6637139",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "554915f5-cae8-4440-9bc7-a2ad720d912e",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-build-tools-impl@2.4.20",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "c14fb968-27d9-4098-97e4-1f63348f0dd3",
+          "referenceType": "BlackDuck-Component"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "Kotlin Build Tools Impl",
+      "originator": "Organization: org.jetbrains.kotlin",
+      "supplier": "Organization: org.jetbrains.kotlin",
+      "versionInfo": "2.4.20"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---58ff2063-09ef-41c8-91c6-96e3c3609bed",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.google.code.gson\\:gson:2.13.2:redhat00001:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.google.code.gson\\:gson:2.13.2:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.google.code.gson\\:gson:2.13.2:redhat00003:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "58ff2063-09ef-41c8-91c6-96e3c3609bed",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "5268f229-3e37-4068-ad3a-18f0bfbf8b34",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.google.code.gson/gson@2.13.2",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "5971db30-f8ef-4f17-a90c-ce487d963258",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:square_inc:google_gson:2.13.2:redhat00001:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:square_inc:google_gson:2.13.2:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "googlegson",
+      "originator": "Organization: com.google.code.gson",
+      "supplier": "Organization: com.google.code.gson",
+      "versionInfo": "2.13.2"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---5eefb835-14af-4065-9117-d948c522b009",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:qos.ch:logback:1.5.37:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:ch.qos.logback\\:logback-core:1.5.37:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/ch.qos.logback/logback-classic@1.5.37",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "5eefb835-14af-4065-9117-d948c522b009",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:ch.qos.logback\\:logback-classic:1.5.37:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:logback:logback:1.5.37:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "bc4083f9-04c2-4f2a-8326-3cbc90619e99",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "6ca9663c-41d4-44c0-8d1e-b1b12745bdc5",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:qos:logback:1.5.37:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "EPL-2.0",
+      "licenseDeclared": "(EPL-2.0)",
+      "name": "Logback",
+      "originator": "Organization: maven",
+      "supplier": "Organization: maven",
+      "versionInfo": "1.5.37"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---652d2944-a503-4eee-bdbf-40b247e41af9",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/io.undertow/undertow-servlet@2.3.24.Final",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "d075e9f9-ee31-439b-8116-31e81c873d0e",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:io.undertow\\:undertow-servlet:2.3.24:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "652d2944-a503-4eee-bdbf-40b247e41af9",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "2c0c93f8-63e5-483e-ae8e-e336ad965e8c",
+          "referenceType": "BlackDuck-Component"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "Undertow Servlet",
+      "originator": "Organization: io.undertow",
+      "supplier": "Organization: io.undertow",
+      "versionInfo": "2.3.24.Final"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---68cc071e-568f-49f7-aaa8-82d321152643",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "68cc071e-568f-49f7-aaa8-82d321152643",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "81a47718-8462-469e-94f9-43533fdad5be",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "df44d139-ec75-4032-b938-448ab4a5bded",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "LicenseRef-f6eccc87-62ff-4ffd-9fa7-763d1a436125",
+      "licenseDeclared": "LicenseRef-f6eccc87-62ff-4ffd-9fa7-763d1a436125",
+      "name": "jakarta.xml.bind:jakarta.xml.bind-api",
+      "originator": "Organization: jakarta.xml.bind",
+      "supplier": "Organization: jakarta.xml.bind",
+      "versionInfo": "4.0.5"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---6cfa3541-df06-48b7-bb91-4ba7ddd20057",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.slf4j/slf4j-api@2.0.17",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "ca782761-ef54-4eb6-b7f0-b9fbb15a0698",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "2b37da16-ab45-4fb6-b17e-5712b56c98a4",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "6cfa3541-df06-48b7-bb91-4ba7ddd20057",
+          "referenceType": "BlackDuck-ComponentVersion"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "name": "SLF4J API Module",
+      "originator": "Organization: org.slf4j",
+      "supplier": "Organization: org.slf4j",
+      "versionInfo": "2.0.17"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---856d49b4-217c-43c6-9763-57b7cc461f0e",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "89ed54f5-470e-43ff-82d8-f53fc55cfea7",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "856d49b4-217c-43c6-9763-57b7cc461f0e",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-csv@2.22.4",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "9b61106e-aeec-4de8-835b-be842f0c62b6",
+          "referenceType": "BlackDuck-Component"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "jackson-dataformat-csv",
+      "originator": "Organization: com.fasterxml.jackson.dataformat",
+      "supplier": "Organization: com.fasterxml.jackson.dataformat",
+      "versionInfo": "2.22.4"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---8f69948e-27d1-4fb7-a7e6-95ef7676c3ec",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-klib-commonizer-embeddable@2.4.20",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "ec828560-1ab8-44ee-8a53-5c532e59604c",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "9ba49750-93b4-4b60-bd61-86abffcbb10f",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "8f69948e-27d1-4fb7-a7e6-95ef7676c3ec",
+          "referenceType": "BlackDuck-ComponentVersion"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "org.jetbrains.kotlin:kotlin-klib-commonizer-embeddable",
+      "originator": "Organization: org.jetbrains.kotlin",
+      "supplier": "Organization: org.jetbrains.kotlin",
+      "versionInfo": "2.4.20"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---917649bb-90ee-49ff-9efb-5d20d549311c",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "8033c20d-12e5-4b77-ae71-55bf34abd4e7",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "917649bb-90ee-49ff-9efb-5d20d549311c",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:jetbrains:kotlin:2.4.20:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@2.4.20",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "ecbf67e0-977b-40dd-830d-42c44c595a57",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.jetbrains.kotlin\\:kotlin-stdlib:2.4.20:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "Kotlin",
+      "originator": "Organization: org.jetbrains.kotlin",
+      "supplier": "Organization: org.jetbrains.kotlin",
+      "versionInfo": "2.4.20"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---91766753-8972-4f1b-80f3-1263cf48c98d",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "91766753-8972-4f1b-80f3-1263cf48c98d",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "c66379da-7ae2-4391-ae24-619d25f43ab4",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/marklogic/java-client-api@8.2.0",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "f606457e-54ba-4612-b6dd-1a783fc427fd",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "marklogic/java-client-api",
+      "originator": "Organization: marklogic",
+      "supplier": "Organization: marklogic",
+      "versionInfo": "8.2.0"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---9df85d29-58b6-4214-a54c-532b24fa1e72",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "9df85d29-58b6-4214-a54c-532b24fa1e72",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "ce7ad18a-6e02-4565-a51c-4fc2c5bc7c47",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.fasterxml.jackson.core\\:jackson-databind:2.22.4:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:fastxml:jackson-databind:2.22.4:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:redhat_package:jackson-databind:2.22.4:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:fasterxml:jackson-databind:2.22.4:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.22.4",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "616ca24e-0271-473a-96fd-c85d756d8040",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "jackson-databind",
+      "originator": "Organization: com.fasterxml.jackson.core",
+      "supplier": "Organization: com.fasterxml.jackson.core",
+      "versionInfo": "2.22.4"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---9e9f3df9-621d-4983-9756-7aaf6067aec6",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "9e9f3df9-621d-4983-9756-7aaf6067aec6",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "c5c549d3-e8c1-41c6-a16c-976bfb449e37",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:redhat:undertow:2.3.24:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:io.undertow\\:undertow-parent:2.3.24:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:undertow_project:undertow:2.3.24:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:redhat_package:undertow-core:2.3.24:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:io.undertow\\:undertow-core:2.3.24:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/io.undertow/undertow-core@2.3.24.Final",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "ef4ca8a0-12c0-4a30-a315-1db55b382852",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "undertow",
+      "originator": "Organization: io.undertow",
+      "supplier": "Organization: io.undertow",
+      "versionInfo": "2.3.24"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---b4bdf90b-19fb-4f35-9da0-b392c0200a3d",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "483dba3d-4072-441c-9667-a0eab1b2c553",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.opencsv/opencsv@5.12.0",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "9e3f195f-5a55-43f0-806a-a421ae2570f1",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "b4bdf90b-19fb-4f35-9da0-b392c0200a3d",
+          "referenceType": "BlackDuck-ComponentVersion"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "opencsv",
+      "originator": "Organization: com.opencsv",
+      "supplier": "Organization: com.opencsv",
+      "versionInfo": "5.12.0"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---bd04192c-3480-4783-855c-f78038b952eb",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-build-tools-compat@2.4.20",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "45ccfcf0-62a6-4fe7-af6f-64b1f2211b96",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "59e375f5-5d75-47f5-9e1a-19abe6ff6753",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "bd04192c-3480-4783-855c-f78038b952eb",
+          "referenceType": "BlackDuck-ComponentVersion"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "Kotlin Build Tools Compat",
+      "originator": "Organization: org.jetbrains.kotlin",
+      "supplier": "Organization: org.jetbrains.kotlin",
+      "versionInfo": "2.4.20"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---c5122a83-d3db-4034-80af-4a50f6fc28cb",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.jdom\\:jdom2:2.0.6.1:redhat00002:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:jdom:jdom:2.0.6.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jdom/jdom2@2.0.6.1",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.jdom\\:jdom2:2.0.6.1:redhat00001:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:org.jdom\\:jdom2:2.0.6.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "c5122a83-d3db-4034-80af-4a50f6fc28cb",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "e72f3ef3-d2fe-40b1-939a-f1c6e6a72757",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "8602fd63-8954-45ac-8ba7-9a3a3f62d4f1",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "LicenseRef-692b8e72-ca72-470a-9d5b-e787f36ac4ea",
+      "licenseDeclared": "LicenseRef-692b8e72-ca72-470a-9d5b-e787f36ac4ea",
+      "name": "JDOM",
+      "originator": "Organization: org.jdom",
+      "supplier": "Organization: org.jdom",
+      "versionInfo": "2.0.6.1"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---c8969884-d987-44ec-b3b5-81553e24d693",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okio\\:okio:3.18.1:redhat00004:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okio\\:okio:3.18.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:square:okio:3.18.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.squareup.okio/okio-jvm@3.18.1",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "c8969884-d987-44ec-b3b5-81553e24d693",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okio\\:okio-jvm:3.18.1:redhat00004:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okio\\:okio-jvm:3.18.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "92a62dae-28ba-467b-a999-60e889d11a58",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "a1464fc0-beb8-4ca9-98eb-7de3f1728166",
+          "referenceType": "BlackDuck-ComponentVersion"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "OkIO",
+      "originator": "Organization: maven",
+      "supplier": "Organization: maven",
+      "versionInfo": "3.18.1"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---d15e3fae-2e16-4d53-b25b-d1bd70063d6e",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "01b67b40-d028-49e9-be42-b859451cb952",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "d15e3fae-2e16-4d53-b25b-d1bd70063d6e",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/io.github.erdtman/java-json-canonicalization@1.1",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "59bebe19-aca5-4375-ab90-e61b172f50a6",
+          "referenceType": "BlackDuck-Component"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "java-json-canonicalization",
+      "originator": "Organization: io.github.erdtman",
+      "supplier": "Organization: io.github.erdtman",
+      "versionInfo": "1.1"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---de9a861e-dd0c-4d0f-8bbd-0bed2d168643",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "be19c4c7-012e-46b0-a514-50043d1566db",
+          "referenceType": "BlackDuck-Component"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "04fc9968-9f07-439d-acd6-ae03edfde038",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "de9a861e-dd0c-4d0f-8bbd-0bed2d168643",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/org.jetbrains.kotlin/kotlin-scripting-compiler-embeddable@2.4.20",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "org.jetbrains.kotlin:kotlin-scripting-compiler-embeddable",
+      "originator": "Organization: org.jetbrains.kotlin",
+      "supplier": "Organization: org.jetbrains.kotlin",
+      "versionInfo": "2.4.20"
+    },
+    {
+      "SPDXID": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---ede18455-f33e-4234-84de-f9335e83c51f",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okio\\:okio-jvm:3.18.1:redhat00004:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okio\\:okio-jvm:3.18.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okio\\:okio:3.18.1:redhat00004:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:maven_package:com.squareup.okio\\:okio:3.18.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "a1464fc0-beb8-4ca9-98eb-7de3f1728166",
+          "referenceType": "BlackDuck-ComponentVersion"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:maven/com.squareup.okio/okio@3.18.1",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "ede18455-f33e-4234-84de-f9335e83c51f",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:square:okio:3.18.1:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "92a62dae-28ba-467b-a999-60e889d11a58",
+          "referenceType": "BlackDuck-Component"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "name": "OkIO",
+      "originator": "Organization: maven",
+      "supplier": "Organization: maven",
+      "versionInfo": "3.18.1"
     }
   ],
   "relationships": [
@@ -3304,7 +4615,7 @@
       "relatedSpdxElement": "SPDXRef-package-150cb41e-ab27-4243-aa0f-af539733f0f9---1c2cfff6-ad22-4acb-b0d9-c0b786c74e2e"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---18706073-5f3f-4595-9602-34eb77ca39ba",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---18706073-5f3f-4595-9602-34eb77ca39ba",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-18706073-5f3f-4595-9602-34eb77ca39ba---c1a55cab-2206-4388-8b43-003ccd28f9ff"
     },
@@ -3324,22 +4635,22 @@
       "relatedSpdxElement": "SPDXRef-package-1c2cfff6-ad22-4acb-b0d9-c0b786c74e2e---f461f399-e1bc-4e87-a387-a9fd93fb7f4e"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---24779de0-85af-4cd3-bf1c-dfb1a20640f7",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---24779de0-85af-4cd3-bf1c-dfb1a20640f7",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-24779de0-85af-4cd3-bf1c-dfb1a20640f7---71fe75ab-7456-41d6-a473-e3d9aeff8552"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---24779de0-85af-4cd3-bf1c-dfb1a20640f7",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---24779de0-85af-4cd3-bf1c-dfb1a20640f7",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-24779de0-85af-4cd3-bf1c-dfb1a20640f7---ba8efef6-147d-4149-be3f-73903c0d8b69"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---24779de0-85af-4cd3-bf1c-dfb1a20640f7",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---24779de0-85af-4cd3-bf1c-dfb1a20640f7",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-24779de0-85af-4cd3-bf1c-dfb1a20640f7---e2ad7519-e4dd-4d05-b860-c751286b7c24"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---24779de0-85af-4cd3-bf1c-dfb1a20640f7",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---24779de0-85af-4cd3-bf1c-dfb1a20640f7",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-24779de0-85af-4cd3-bf1c-dfb1a20640f7---e9881c28-b70b-465d-8aea-8eeeba571c7a"
     },
@@ -3349,72 +4660,32 @@
       "relatedSpdxElement": "SPDXRef-package-33dce523-d895-4b7c-8dcf-cb5485a6dd29---12c16fde-4500-4076-8037-47be79fc3839"
     },
     {
-      "spdxElementId": "SPDXRef-DOCUMENT",
-      "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f"
-    },
-    {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---1c15acec-9fc7-498d-94f1-d58aaa3da60e",
-      "relationshipType": "DEV_TOOL_OF",
-      "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f"
-    },
-    {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---25cd9b3d-777d-4677-9a73-006af5a02644",
-      "relationshipType": "DEV_TOOL_OF",
-      "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f"
-    },
-    {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---41086f06-25e0-4dbd-a187-ad6ded9cf242",
-      "relationshipType": "DEV_TOOL_OF",
-      "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f"
-    },
-    {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---449f14f9-8bbd-45f8-a299-2cd1edd2212e",
-      "relationshipType": "DEV_TOOL_OF",
-      "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f"
-    },
-    {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---58ff2063-09ef-41c8-91c6-96e3c3609bed",
-      "relationshipType": "DEV_TOOL_OF",
-      "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f"
-    },
-    {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---b4bdf90b-19fb-4f35-9da0-b392c0200a3d",
-      "relationshipType": "DEV_TOOL_OF",
-      "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f"
-    },
-    {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---c5122a83-d3db-4034-80af-4a50f6fc28cb",
-      "relationshipType": "DEV_TOOL_OF",
-      "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f"
-    },
-    {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---150cb41e-ab27-4243-aa0f-af539733f0f9"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---18706073-5f3f-4595-9602-34eb77ca39ba"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---24779de0-85af-4cd3-bf1c-dfb1a20640f7"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---281d1adf-bd3c-44c5-8d11-5eddda3fe5a5"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---2d3096bd-5e9d-48b9-9260-358f3555e5e1"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---33dce523-d895-4b7c-8dcf-cb5485a6dd29"
     },
@@ -3429,19 +4700,14 @@
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---41086f06-25e0-4dbd-a187-ad6ded9cf242"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---4e6e1fe3-ebbf-4131-b84c-16b686423db4"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---554915f5-cae8-4440-9bc7-a2ad720d912e"
-    },
-    {
-      "spdxElementId": "SPDXRef-package-58ff2063-09ef-41c8-91c6-96e3c3609bed---e33a7026-c61d-4d05-83d3-148a4a184639",
-      "relationshipType": "DEV_TOOL_OF",
-      "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---58ff2063-09ef-41c8-91c6-96e3c3609bed"
     },
     {
       "spdxElementId": "SPDXRef-package-652d2944-a503-4eee-bdbf-40b247e41af9---3758fb94-8bf8-460e-b41c-791620852a01",
@@ -3454,42 +4720,42 @@
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---652d2944-a503-4eee-bdbf-40b247e41af9"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---652d2944-a503-4eee-bdbf-40b247e41af9"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---68cc071e-568f-49f7-aaa8-82d321152643"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---6cfa3541-df06-48b7-bb91-4ba7ddd20057"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---856d49b4-217c-43c6-9763-57b7cc461f0e"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---8f69948e-27d1-4fb7-a7e6-95ef7676c3ec"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---917649bb-90ee-49ff-9efb-5d20d549311c"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---91766753-8972-4f1b-80f3-1263cf48c98d"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---9df85d29-58b6-4214-a54c-532b24fa1e72"
     },
@@ -3504,32 +4770,22 @@
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---9e9f3df9-621d-4983-9756-7aaf6067aec6"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---9e9f3df9-621d-4983-9756-7aaf6067aec6"
     },
     {
-      "spdxElementId": "SPDXRef-package-b4bdf90b-19fb-4f35-9da0-b392c0200a3d---2e462485-dbac-4933-81c3-453fcedaa3bc",
-      "relationshipType": "DEV_TOOL_OF",
-      "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---b4bdf90b-19fb-4f35-9da0-b392c0200a3d"
-    },
-    {
-      "spdxElementId": "SPDXRef-package-b4bdf90b-19fb-4f35-9da0-b392c0200a3d---72334dfc-4788-43ca-902e-83e6dd30673f",
-      "relationshipType": "DEV_TOOL_OF",
-      "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---b4bdf90b-19fb-4f35-9da0-b392c0200a3d"
-    },
-    {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---bd04192c-3480-4783-855c-f78038b952eb"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---d15e3fae-2e16-4d53-b25b-d1bd70063d6e"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---de9a861e-dd0c-4d0f-8bbd-0bed2d168643"
     },
@@ -3544,7 +4800,7 @@
       "relatedSpdxElement": "SPDXRef-package-41086f06-25e0-4dbd-a187-ad6ded9cf242---898aebf7-b298-4bce-a2d9-a5d97e695854"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---554915f5-cae8-4440-9bc7-a2ad720d912e",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---554915f5-cae8-4440-9bc7-a2ad720d912e",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-554915f5-cae8-4440-9bc7-a2ad720d912e---a671f337-c41f-4a3c-919f-1153d67cf2a0"
     },
@@ -3554,12 +4810,12 @@
       "relatedSpdxElement": "SPDXRef-package-554915f5-cae8-4440-9bc7-a2ad720d912e---af176b40-31d7-43d6-a6bc-0769f5d2b2db"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---554915f5-cae8-4440-9bc7-a2ad720d912e",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---554915f5-cae8-4440-9bc7-a2ad720d912e",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-554915f5-cae8-4440-9bc7-a2ad720d912e---af176b40-31d7-43d6-a6bc-0769f5d2b2db"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---554915f5-cae8-4440-9bc7-a2ad720d912e",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---554915f5-cae8-4440-9bc7-a2ad720d912e",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-554915f5-cae8-4440-9bc7-a2ad720d912e---d7aed97f-b488-4635-9af6-00e6dbba10f1"
     },
@@ -3569,12 +4825,12 @@
       "relatedSpdxElement": "SPDXRef-package-554915f5-cae8-4440-9bc7-a2ad720d912e---d829792c-1d6d-4eee-9714-128561aa2456"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---554915f5-cae8-4440-9bc7-a2ad720d912e",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---554915f5-cae8-4440-9bc7-a2ad720d912e",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-554915f5-cae8-4440-9bc7-a2ad720d912e---d829792c-1d6d-4eee-9714-128561aa2456"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---554915f5-cae8-4440-9bc7-a2ad720d912e",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---554915f5-cae8-4440-9bc7-a2ad720d912e",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-554915f5-cae8-4440-9bc7-a2ad720d912e---f3ebf489-7872-49ee-b132-3ddcba29c8b9"
     },
@@ -3589,7 +4845,7 @@
       "relatedSpdxElement": "SPDXRef-package-71fe75ab-7456-41d6-a473-e3d9aeff8552---82f5ecb3-e6b0-4734-a27a-c786ad5dd939"
     },
     {
-      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---917649bb-90ee-49ff-9efb-5d20d549311c",
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---917649bb-90ee-49ff-9efb-5d20d549311c",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-917649bb-90ee-49ff-9efb-5d20d549311c---1a801cdc-2824-4610-a435-892093bc79a9"
     },
@@ -3702,6 +4958,201 @@
       "spdxElementId": "SPDXRef-package-24779de0-85af-4cd3-bf1c-dfb1a20640f7---e9881c28-b70b-465d-8aea-8eeeba571c7a",
       "relationshipType": "DYNAMIC_LINK",
       "relatedSpdxElement": "SPDXRef-package-e9881c28-b70b-465d-8aea-8eeeba571c7a---f22fff30-7db9-4fa1-9eb2-9bb52a62b758"
+    },
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---1c15acec-9fc7-498d-94f1-d58aaa3da60e",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---25cd9b3d-777d-4677-9a73-006af5a02644",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---41086f06-25e0-4dbd-a187-ad6ded9cf242",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---449f14f9-8bbd-45f8-a299-2cd1edd2212e",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---58ff2063-09ef-41c8-91c6-96e3c3609bed",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---b4bdf90b-19fb-4f35-9da0-b392c0200a3d",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---c5122a83-d3db-4034-80af-4a50f6fc28cb",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---150cb41e-ab27-4243-aa0f-af539733f0f9"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---18706073-5f3f-4595-9602-34eb77ca39ba"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---24779de0-85af-4cd3-bf1c-dfb1a20640f7"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---281d1adf-bd3c-44c5-8d11-5eddda3fe5a5"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---2d3096bd-5e9d-48b9-9260-358f3555e5e1"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---33dce523-d895-4b7c-8dcf-cb5485a6dd29"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---1c15acec-9fc7-498d-94f1-d58aaa3da60e",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---25cd9b3d-777d-4677-9a73-006af5a02644",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---41086f06-25e0-4dbd-a187-ad6ded9cf242",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---449f14f9-8bbd-45f8-a299-2cd1edd2212e",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---58ff2063-09ef-41c8-91c6-96e3c3609bed",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---b4bdf90b-19fb-4f35-9da0-b392c0200a3d",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-3696a101-d10e-4fd7-879a-4a2a853d0b6f---c5122a83-d3db-4034-80af-4a50f6fc28cb",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---3696a101-d10e-4fd7-879a-4a2a853d0b6f"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---4e6e1fe3-ebbf-4131-b84c-16b686423db4"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---554915f5-cae8-4440-9bc7-a2ad720d912e"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-58ff2063-09ef-41c8-91c6-96e3c3609bed---e33a7026-c61d-4d05-83d3-148a4a184639",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---58ff2063-09ef-41c8-91c6-96e3c3609bed"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---652d2944-a503-4eee-bdbf-40b247e41af9"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---68cc071e-568f-49f7-aaa8-82d321152643"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---6cfa3541-df06-48b7-bb91-4ba7ddd20057"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---856d49b4-217c-43c6-9763-57b7cc461f0e"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---8f69948e-27d1-4fb7-a7e6-95ef7676c3ec"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---917649bb-90ee-49ff-9efb-5d20d549311c"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---91766753-8972-4f1b-80f3-1263cf48c98d"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---9df85d29-58b6-4214-a54c-532b24fa1e72"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---9e9f3df9-621d-4983-9756-7aaf6067aec6"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-b4bdf90b-19fb-4f35-9da0-b392c0200a3d---2e462485-dbac-4933-81c3-453fcedaa3bc",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---b4bdf90b-19fb-4f35-9da0-b392c0200a3d"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-b4bdf90b-19fb-4f35-9da0-b392c0200a3d---72334dfc-4788-43ca-902e-83e6dd30673f",
+      "relationshipType": "DEV_TOOL_OF",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---b4bdf90b-19fb-4f35-9da0-b392c0200a3d"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---bd04192c-3480-4783-855c-f78038b952eb"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---d15e3fae-2e16-4d53-b25b-d1bd70063d6e"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-e9c12b3d-afe4-45b3-82c5-65948b9225f6---de9a861e-dd0c-4d0f-8bbd-0bed2d168643"
     }
   ]
 }
