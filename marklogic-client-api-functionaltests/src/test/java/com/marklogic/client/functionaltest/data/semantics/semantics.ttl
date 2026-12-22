@@ -75,13 +75,13 @@
    rdf:type foaf:Person;
    foaf:name "Sam Ruby";
    foaf:homepage <http://intertwingly.net/blog/>;
-   foaf:mbox <mailto:rubys@intertwingly.net>;
+   foaf:mbox <mailto:rubys@example.org>;
    foaf:affiliation <http://dbpedia.org/resource/IBM>;
    rdfs:comment "Sam Ruby is a prominent software developer who has made significant contributions to many of the Apache Software Foundation's open source software projects, and to the standardization of web feeds via his involvement with the Atom web feed standard and the feedvalidator.org web service.".
 
 <http://dbpedia.org/resource/Roy_Fielding>
    rdf:type foaf:Person;
-   foaf:mbox <mailto:fielding@gbiv.com>;
+   foaf:mbox <mailto:fielding@example.org>;
    foaf:affiliation <http://dbpedia.org/resource/Adobe>;
    rdfs:comment "Roy Thomas Fielding is an American computer scientist, one of the principal authors of the HTTP specification, an authority on computer network architecture and co-founder of the Apache HTTP Server project.".
 
@@ -289,7 +289,7 @@
    rdf:type foaf:Person;
    foaf:name "Eric Young";
    foaf:affiliation <http://dbpedia.org/resource/IBM>;
-   foaf:mbox <mailto:eyang@apache.org>;
+   foaf:mbox <mailto:eyang@example.org>;
    foaf:based_near <http://dbpedia.org/resource/Seattle>;
    sem:timeZoneOffset "-8"^^xs:decimal
    .
@@ -368,9 +368,9 @@
 <http://dbpedia.org/resource/Kan_Zhang>
    rdf:type foaf:Person;
    foaf:name "Kan Zhang";
-   foaf:mbox <mailto:kzhang@apache.org>;
-   foaf:mbox <mailto:kanzhangemail@gmail.com>;
-   foaf:mbox <mailto:kan@yahoo-inc.com>;
+   foaf:mbox <mailto:kzhang@example.org>;
+   foaf:mbox <mailto:kanzhangemail@example.org>;
+   foaf:mbox <mailto:kan@example.org>;
    foaf:affiliation <http://dbpedia.org/resource/IBM>;
    foaf:based_near <http://dbpedia.org/resource/Vancouver>;
    sem:timeZoneOffset "-8"^^xs:decimal
@@ -385,7 +385,7 @@
 <http://dbpedia.org/resource/Luke_Lu>
    rdf:type foaf:Person;
    foaf:name "Luke Lu";
-   foaf:mbox <mailto:llu@apache.org>;
+   foaf:mbox <mailto:llu@example.org>;
    foaf:affiliation <http://dbpedia.org/resource/IBM>;
    foaf:based_near <http://dbpedia.org/resource/Seattle>;
    sem:timeZoneOffset "-8"^^xs:decimal
@@ -408,7 +408,7 @@
    rdf:type foaf:Person;
    foaf:name "Matthew Foley";
    foaf:affiliation <http://dbpedia.org/resource/Hortonworks>;
-   foaf:mbox <mailto:mfoley@hortonworks.com>;
+   foaf:mbox <mailto:mfoley@example.org>;
    foaf:based_near <http://dbpedia.org/resource/Tiajuana>;
    sem:timeZoneOffset "-8"^^xs:decimal
    .
@@ -429,7 +429,7 @@
 <http://dbpedia.org/resource/Nigel_Daley>
    rdf:type foaf:Person;
    foaf:name "Nigel Daley";
-   foaf:mbox <mailto:ndaley@apache.org>;
+   foaf:mbox <mailto:ndaley@example.org>;
    foaf:based_near <http://dbpedia.org/resource/Sunnyvale>;
    sem:timeZoneOffset "-8"^^xs:decimal
    .
@@ -478,7 +478,7 @@
    rdf:type foaf:Person;
    foaf:name "Sanjay Radia";
    foaf:affiliation <http://dbpedia.org/resource/Hortonworks>;
-   foaf:mbox <mailto:sanjay.radia@gmail.com>;
+   foaf:mbox <mailto:sanjay.radia@example.org>;
    foaf:based_near <http://dbpedia.org/resource/Sunnyvale>;
    sem:timeZoneOffset "-8"^^xs:decimal
    .
@@ -532,7 +532,7 @@
 <http://dbpedia.org/resource/Tom_White>
    rdf:type foaf:Person;
    foaf:name "Tom White";
-   foaf:mbox <mailto:twhite@apache.org>;
+   foaf:mbox <mailto:twhite@example.org>;
    foaf:affiliation <http://dbpedia.org/resource/Cloudera>;
    foaf:based_near <http://dbpedia.org/resource/Sunnyvale>;
    sem:timeZoneOffset "-8"^^xs:decimal
@@ -554,7 +554,7 @@
    rdf:type foaf:Person;
    foaf:name "Vinod Kumar Vavilapalli";
    foaf:affiliation <http://dbpedia.org/resource/Hortonworks>;
-   foaf:mbox <mailto:vinodkv@apache.org>;
+   foaf:mbox <mailto:vinodkv@example.org>;
    foaf:based_near <http://dbpedia.org/resource/Santa_Clara>;
    sem:timeZoneOffset "-8"^^xs:decimal
    .
