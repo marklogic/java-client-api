@@ -9,7 +9,7 @@
 
 :G1 { :Monica ex:name "Monica Murphy" .      
       :Monica ex:homepage <http://www.monicamurphy.org> .
-      :Monica ex:email <mailto:monica@monicamurphy.org> .
+      :Monica ex:email <mailto:monica@example.org> .
       :Monica ex:hasSkill ex:Management }
 
 :G2 { :Monica rdf:type ex:Person .
@@ -23,4 +23,4 @@
       _:w2 dc:date "2003-09-03"^^xsd:date .
       _:w2 swp:authority :Chris .
       :Chris rdf:type ex:Person .  
-      :Chris ex:email <mailto:chris@bizer.de> }
+      :Chris ex:email <mailto:chris@example.org> }
