@@ -177,46 +177,46 @@ public class TestSparqlQueryManager extends AbstractFunctionalTest {
     sparqldata.append("id:1111 ad:firstName \"John\" .");
     sparqldata.append("id:1111 ad:lastName  \"Snelson\" .");
     sparqldata.append("id:1111 ad:homeTel   \"(111) 111-1111\" .");
-    sparqldata.append("id:1111 ad:email     \"John.Snelson@marklogic.com\" .");
+    sparqldata.append("id:1111 ad:email     \"John.Snelson@example.org\" .");
 
     sparqldata.append(newline);
     sparqldata.append("id:2222 ad:firstName \"Micah\" .");
     sparqldata.append("id:2222 ad:lastName  \"Dubinko\" .");
     sparqldata.append("id:2222 ad:homeTel   \"(222) 222-2222\" .");
-    sparqldata.append("id:2222 ad:email     \"Micah.Dubinko@marklogic.com\" .");
+    sparqldata.append("id:2222 ad:email     \"Micah.Dubinko@example.org\" .");
 
     sparqldata.append(newline);
     sparqldata.append("id:3333 ad:firstName \"Fei\" .");
     sparqldata.append("id:3333 ad:lastName  \"Ling\" .");
-    sparqldata.append("id:3333 ad:email     \"FeiLing@yahoo.com\" .");
-    sparqldata.append("id:3333 ad:email     \"Fei.Ling@marklogic.com\" .");
+    sparqldata.append("id:3333 ad:email     \"FeiLing@example.org\" .");
+    sparqldata.append("id:3333 ad:email     \"Fei.Ling@example.org\" .");
 
     sparqldata.append(newline);
     sparqldata.append("id:4444 ad:firstName \"Ling\" .");
     sparqldata.append("id:4444 ad:lastName  \"Ling\" .");
-    sparqldata.append("id:4444 ad:email     \"lingling@yahoo.com\" .");
-    sparqldata.append("id:4444 ad:email     \"Ling.Ling@marklogic.com\" .");
+    sparqldata.append("id:4444 ad:email     \"lingling@example.org\" .");
+    sparqldata.append("id:4444 ad:email     \"Ling.Ling@example.org\" .");
 
     sparqldata.append(newline);
     sparqldata.append("id:5555 ad:firstName \"Fei\" .");
     sparqldata.append("id:5555 ad:lastName  \"Xiang\" .");
-    sparqldata.append("id:5555 ad:email     \"FeiXiang@yahoo.comm\" .");
-    sparqldata.append("id:5555 ad:email     \"Fei.Xiang@marklogic.comm\" .");
+    sparqldata.append("id:5555 ad:email     \"FeiXiang@example.org\" .");
+    sparqldata.append("id:5555 ad:email     \"Fei.Xiang@example.org\" .");
 
     sparqldata.append("id:6666 ad:firstName \"Lei\" .");
     sparqldata.append("id:6666 ad:lastName  \"Pei\" .");
     sparqldata.append("id:6666 ad:homeTel   \"(666) 666-6666\" .");
-    sparqldata.append("id:6666 ad:email     \"Lei.Pei@gmail.com\" .");
+    sparqldata.append("id:6666 ad:email     \"Lei.Pei@example.org\" .");
 
     sparqldata.append("id:7777 ad:firstName \"Meng\" .");
     sparqldata.append("id:7777 ad:lastName  \"Chen\" .");
     sparqldata.append("id:7777 ad:homeTel   \"(777) 777-7777\" .");
-    sparqldata.append("id:7777 ad:email     \"Meng.Chen@gmail.com\" .");
+    sparqldata.append("id:7777 ad:email     \"Meng.Chen@example.org\" .");
 
     sparqldata.append("id:8888 ad:firstName \"Lihan\" .");
     sparqldata.append("id:8888 ad:lastName  \"Wang\" .");
-    sparqldata.append("id:8888 ad:email     \"lihanwang@yahoo.com\" .");
-    sparqldata.append("id:8888 ad:email     \"Lihan.Wang@gmail.com\" .");
+    sparqldata.append("id:8888 ad:email     \"lihanwang@example.org\" .");
+    sparqldata.append("id:8888 ad:email     \"Lihan.Wang@example.org\" .");
     writeSPARQLDataFromString(sparqldata.toString(), customGraph);
 
     // Write the triples into a graph name with Multi-byte characters.
