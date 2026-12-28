@@ -169,7 +169,7 @@ public class HTTPKerberosAuthInterceptor implements Interceptor {
      * API populates the service ticket in the Subject and reuses it
      *
      */
-    Subject.doAs(loginContext.getSubject(), action);
+    //Subject.doAs(loginContext.getSubject(), action);
     return action.getNegotiateToken();
   }
 

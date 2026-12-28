@@ -205,7 +205,7 @@ class OneWaySSLTest {
 		DatabaseClient client = buildTrustAllClientWithSSLProtocol("TLSv1.2");
 		MarkLogicIOException ex = Assertions.assertThrows(MarkLogicIOException.class, () -> client.checkConnection());
 		String expected = "Error occurred while calling https://localhost:8012/v1/ping; " +
-			"javax.net.ssl.SSLHandshakeException: Received fatal alert: protocol_version ; possible reasons for the " +
+			"javax.net.ssl.SSLHandshakeException: (protocol_version) Received fatal alert: protocol_version ; possible reasons for the " +
 			"error include that a MarkLogic app server may not be listening on the port, or MarkLogic was stopped or " +
 			"restarted during the request; check the MarkLogic server logs for more information.";
 		assertEquals(expected, ex.getMessage());

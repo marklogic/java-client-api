@@ -8,16 +8,13 @@ import com.marklogic.client.datamovement.QueryBatcher;
 import com.marklogic.client.query.StructuredQueryBuilder;
 import com.marklogic.client.query.StructuredQueryDefinition;
 import com.marklogic.client.test.Common;
-import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.Test;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 
 import java.util.ArrayList;
 import java.util.List;
 
 public class QueryBatcherImplTest {
-  private Logger logger = LoggerFactory.getLogger(QueryBatcherImplTest.class);
+
   private static DataMovementManager moveMgr = Common.connect().newDataMovementManager();
 
   @Test
@@ -51,11 +48,5 @@ public class QueryBatcherImplTest {
     StructuredQueryDefinition query = new StructuredQueryBuilder().and();
     QueryBatcher batcher = moveMgr.newQueryBatcher(query);
     moveMgr.stopJob(batcher);
-  }
-
-  @AfterAll
-  public static void afterClass() {
-    System.gc();
-    System.runFinalization();
   }
 }

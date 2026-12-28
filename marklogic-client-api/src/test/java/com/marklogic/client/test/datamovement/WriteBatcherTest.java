@@ -772,7 +772,7 @@ public class WriteBatcherTest {
       public void run() {
 
         for (int j =0 ;j < 100; j++){
-          String uri ="/local/json-"+ j+"-"+Thread.currentThread().getId();
+          String uri ="/local/json-"+ j+"-"+Thread.currentThread().getName();
           DocumentMetadataHandle meta = new DocumentMetadataHandle()
             .withCollections(collection, whbTestCollection);
           batcher.add(uri, meta, new StringHandle("test").withFormat(Format.TEXT));
@@ -829,7 +829,7 @@ public class WriteBatcherTest {
       public void run() {
 
         for (int j =0 ;j < 100; j++){
-          String uri ="/local/json-"+ j+"-"+Thread.currentThread().getId();
+          String uri ="/local/json-"+ j+"-"+Thread.currentThread().getName();
           DocumentMetadataHandle meta = new DocumentMetadataHandle()
             .withCollections(collection, whbTestCollection);
           batcher.add(uri, meta, fileHandle);
@@ -961,7 +961,7 @@ public class WriteBatcherTest {
         try {
 
           for (int j =0 ;j < 100; j++){
-            String uri ="/local/multi-"+ j+"-"+Thread.currentThread().getId();
+            String uri ="/local/multi-"+ j+"-"+Thread.currentThread().getName();
             logger.debug("[testMultipleFlushAnStop_Issue109] add URI:"+ uri);
             DocumentMetadataHandle meta = new DocumentMetadataHandle()
               .withCollections(collection, whbTestCollection);
@@ -1059,7 +1059,7 @@ public class WriteBatcherTest {
       public void run() {
         try {
           for (int j =0 ;j < 400; j++){
-            String uri ="/local/multi-"+ j+"-"+Thread.currentThread().getId();
+            String uri ="/local/multi-"+ j+"-"+Thread.currentThread().getName();
             DocumentMetadataHandle meta = new DocumentMetadataHandle()
               .withCollections(collection, whbTestCollection);
             ihbMT.add(uri, meta, new StringHandle("test"));

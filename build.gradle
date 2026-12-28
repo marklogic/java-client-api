@@ -5,10 +5,15 @@
 subprojects {
 	apply plugin: 'java-library'
 
+	// Use Java 25 for compilation, but target Java 17 for the compiled bytecode.
 	java {
 		toolchain {
-			languageVersion = JavaLanguageVersion.of(17)
+			languageVersion = JavaLanguageVersion.of(25)
 		}
+	}
+
+	tasks.withType(JavaCompile).configureEach {
+		options.release = 17
 	}
 
 	configurations {
