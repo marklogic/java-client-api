@@ -5,11 +5,15 @@ package com.marklogic.client.test;
 
 import com.marklogic.client.MarkLogicIOException;
 import com.marklogic.client.impl.HandleAccessor;
+import com.marklogic.client.io.JAXBHandle;
 import com.marklogic.client.io.QueryOptionsListHandle;
 import com.marklogic.client.io.TuplesHandle;
 import com.marklogic.client.io.ValuesHandle;
 import com.marklogic.client.io.ValuesListHandle;
 import com.marklogic.client.io.marker.AbstractReadHandle;
+import com.marklogic.client.test.util.Refers;
+import jakarta.xml.bind.JAXBContext;
+import jakarta.xml.bind.JAXBException;
 import org.junit.jupiter.api.Test;
 
 import java.io.ByteArrayInputStream;
@@ -57,6 +61,13 @@ class XmlResponseHandleSecurityTest {
       "<uri>/u</uri></values></values-list>";
     verify(handle, "values-list", xml);
     assertEquals("/u", handle.getValuesMap().get("test"));
+  }
+
+  @Test
+  void jaxb() throws JAXBException {
+    JAXBHandle<Refers> handle = new JAXBHandle<>(JAXBContext.newInstance(Refers.class));
+    verify(handle, "refers", "<refers><name>test</name></refers>");
+    assertEquals("test", handle.get().name);
   }
 
   private void verify(AbstractReadHandle handle, String root, String xml) {
